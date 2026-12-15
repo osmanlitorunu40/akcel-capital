@@ -1,465 +1,3672 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-  <!-- Haupt-SEO für Google & Suchmaschinen -->
-  <title>Akcel Capital – Kundenverwaltungs-Dashboard</title>
-  <meta name="description" content="Akcel Capital Kundenverwaltungs-Dashboard: Zentrale Übersicht, Portfolio-Management und digitale Kundenverwaltung von Akcel Capital.">
-  <meta name="keywords" content="Akcel Capital, Kundenverwaltung, Dashboard, Portfolio Management, Akcel Capital Portal">
-  <meta name="author" content="Akcel Capital">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://osmanlitorunu40.github.io/akcel-capital/">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AKCEL CAPITAL | Immobilien · Finanzierung · Hausverwaltung</title>
 
-  <!-- Vorschau beim Teilen auf WhatsApp, Discord, LinkedIn & Social Media -->
-  <meta property="og:title" content="Akcel Capital – Kundenverwaltungs-Dashboard">
-  <meta property="og:description" content="Zentrale Übersicht und digitale Kundenverwaltung von Akcel Capital.">
-  <meta property="og:url" content="https://osmanlitorunu40.github.io/akcel-capital/">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Akcel Capital">
+  <!-- ========================================================================
+       GOOGLE SEO & SOCIAL-MEDIA META-TAGS (Bitte GitHub-URL unten anpassen)
+       ======================================================================== -->
+  <meta name="description" content="AKCEL CAPITAL – Ihr Ansprechpartner für Immobilienvermittlung, Bau- und Immobilienfinanzierung, Privatkredite sowie professionelle WEG- und Mietverwaltung. Alles aus einer Hand." />
+  <meta name="keywords" content="AKCEL CAPITAL, Immobilien, Immobilienfinanzierung, Baufinanzierung, Privatfinanzierung, Fahrzeugfinanzierung, Hausverwaltung, WEG-Verwaltung, Mietverwaltung, Neuwied" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="AKCEL CAPITAL" />
+  <link rel="canonical" href="https://IHR-NUTZERNAME.github.io/IHR-REPO-NAME/" />
 
-  <!-- Strukturierte Daten (Schema.org) für bessere Google-Erkennung -->
+  <!-- Vorschau-Karte beim Teilen auf WhatsApp, LinkedIn & Social Media -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="de_DE" />
+  <meta property="og:site_name" content="AKCEL CAPITAL" />
+  <meta property="og:title" content="AKCEL CAPITAL | Immobilien · Finanzierung · Verwaltung" />
+  <meta property="og:description" content="Immobilien. Finanzierung. Verwaltung. Alles aus einer Hand. Persönliche Betreuung und individuelle Lösungen für Ihre Zukunft." />
+  <meta property="og:url" content="https://IHR-NUTZERNAME.github.io/IHR-REPO-NAME/" />
+
+  <!-- Strukturierte Unternehmensdaten (JSON-LD) für die Google-Suche -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "Akcel Capital",
-    "alternateName": "Akcel Capital Kundenverwaltung",
-    "url": "https://osmanlitorunu40.github.io/akcel-capital/"
+    "@type": "FinancialService",
+    "name": "AKCEL CAPITAL",
+    "description": "Immobilienvermittlung, Immobilienfinanzierung, Privatfinanzierung und professionelle WEG- und Mietverwaltung aus einer Hand.",
+    "url": "https://IHR-NUTZERNAME.github.io/IHR-REPO-NAME/",
+    "areaServed": "Deutschland",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Neuwied",
+      "addressCountry": "DE"
+    },
+    "knowsAbout": [
+      "Immobilienvermittlung",
+      "Baufinanzierung",
+      "Immobilienfinanzierung",
+      "Privatfinanzierung",
+      "Fahrzeugfinanzierung",
+      "WEG-Verwaltung",
+      "Mietverwaltung"
+    ]
   }
   </script>
 
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
   <style>
+    /* ==========================================================================
+       1. DESIGN-TOKENS: STRAHLENDES WEISS, ELFENBEIN & METALLIC-GOLD
+       ========================================================================== */
     :root {
-      --bg: #0b0f19;
-      --surface: #131a2a;
-      --surface-hover: #1a2338;
-      --border: #232f4b;
-      --accent: #3b82f6;
-      --accent-glow: rgba(59, 130, 246, 0.25);
-      --text: #f1f5f9;
-      --muted: #94a3b8;
-      --success: #10b981;
-      --warning: #f59e0b;
+      --bg-pure: #FFFFFF;
+      --bg-ivory: #FAF8F5;
+      --bg-champagne: #F3EFE8;
+      --text-espresso: #1F1C18;
+      --text-charcoal: #4A443D;
+      --text-muted: #787067;
+      --gold-primary: #B88A3E;
+      --gold-deep: #8A611F;
+      --gold-light: #DFBD69;
+      --border-gold: rgba(184, 138, 62, 0.25);
+      --border-gold-strong: rgba(184, 138, 62, 0.55);
+      --shadow-soft: 0 10px 30px rgba(31, 28, 24, 0.05);
+      --shadow-card: 0 14px 36px rgba(138, 97, 31, 0.08);
+      --success-bg: #EEF7F1;
+      --success-text: #1E6B3B;
+      --success-border: #B7DFC5;
+      --warning-bg: #FDF6EC;
+      --warning-text: #8F5B14;
+      --warning-border: #ECD1A6;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --radius-xl: 22px;
+      --transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
 
-    body {
-      background-color: var(--bg);
-      color: var(--text);
-      min-height: 100vh;
+    html, body {
+      min-height: 100%;
+      background-color: var(--bg-ivory);
+      color: var(--text-espresso);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    .font-serif-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    /* ==========================================================================
+       2. REINWEISSES INTRO-OVERLAY MIT GOLDENEM AKCEL CAPITAL LOGO
+       ========================================================================== */
+    .intro-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: radial-gradient(circle at center, #FFFFFF 45%, #FAF8F5 100%);
       display: flex;
       flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      opacity: 1;
+      visibility: visible;
+      transition: opacity 0.85s ease, visibility 0.85s ease;
     }
 
-    header {
-      background-color: var(--surface);
-      border-bottom: 1px solid var(--border);
-      padding: 1.25rem 2rem;
+    .intro-overlay.fade-out {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .intro-logo-stage {
       display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      animation: introLogoReveal 1.3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes introLogoReveal {
+      0% {
+        opacity: 0;
+        transform: translateY(16px) scale(0.96);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .intro-skip-btn {
+      position: absolute;
+      bottom: 28px;
+      right: 32px;
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-deep);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 9px 18px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .intro-skip-btn:hover {
+      background: var(--bg-champagne);
+      border-color: var(--gold-primary);
+    }
+
+    /* ==========================================================================
+       3. APP-LAYOUT (SIDEBAR + HAUPTBEREICH)
+       ========================================================================== */
+    .app-shell {
+      display: flex;
+      min-height: 100vh;
+      opacity: 0;
+      transition: opacity 0.8s ease;
+    }
+
+    .app-shell.revealed {
+      opacity: 1;
+    }
+
+    .sidebar {
+      width: 285px;
+      background: var(--bg-pure);
+      border-right: 1px solid var(--border-gold);
+      display: flex;
+      flex-direction: column;
       justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 1rem;
+      padding: 26px 18px;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow-y: auto;
+      z-index: 40;
+      transition: transform 0.3s ease;
     }
 
-    .brand {
+    .sidebar-brand {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 8px 8px 20px;
+      border-bottom: 1px solid var(--border-gold);
+      margin-bottom: 18px;
+    }
+
+    .brand-wordmark {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.55rem;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      background: linear-gradient(135deg, #8A611F 0%, #C89B4B 50%, #8A611F 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-top: 8px;
+      line-height: 1.1;
+    }
+
+    .brand-capital-row {
       display: flex;
       align-items: center;
-      gap: 0.75rem;
-    }
-
-    .brand-logo {
-      width: 38px;
-      height: 38px;
-      background: linear-gradient(135deg, #3b82f6, #1d4ed8);
-      border-radius: 8px;
-      display: grid;
-      place-items: center;
-      font-weight: 800;
-      font-size: 1.1rem;
-      box-shadow: 0 0 15px var(--accent-glow);
-    }
-
-    .brand h1 {
-      font-size: 1.35rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-    }
-
-    .brand span {
-      display: block;
-      font-size: 0.8rem;
-      color: var(--muted);
-      font-weight: 400;
-    }
-
-    main {
-      max-width: 1200px;
+      justify-content: center;
+      gap: 8px;
       width: 100%;
-      margin: 2rem auto;
-      padding: 0 1.5rem;
+      margin-top: 3px;
+    }
+
+    .brand-line-left {
+      height: 1.5px;
+      flex: 1;
+      background: linear-gradient(90deg, transparent 0%, #B88A3E 100%);
+    }
+
+    .brand-line-right {
+      height: 1.5px;
+      flex: 1;
+      background: linear-gradient(90deg, #B88A3E 0%, transparent 100%);
+    }
+
+    .brand-capital-text {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.42em;
+      color: var(--gold-deep);
+      padding-left: 0.42em;
+    }
+
+    .brand-subline {
+      font-size: 0.54rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      color: var(--text-muted);
+      margin-top: 6px;
+      text-transform: uppercase;
+    }
+
+    .sidebar-section-label {
+      font-size: 0.66rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      padding: 12px 12px 6px;
+    }
+
+    .nav-menu {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .nav-item {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      width: 100%;
+      padding: 11px 13px;
+      border-radius: var(--radius-md);
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-charcoal);
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-align: left;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .nav-item:hover {
+      background: var(--bg-ivory);
+      color: var(--gold-deep);
+      border-color: var(--border-gold);
+    }
+
+    .nav-item.active {
+      background: linear-gradient(135deg, rgba(184, 138, 62, 0.13) 0%, rgba(223, 189, 105, 0.2) 100%);
+      color: var(--gold-deep);
+      border-color: var(--border-gold-strong);
+      box-shadow: 0 4px 12px rgba(184, 138, 62, 0.08);
+    }
+
+    .nav-item-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold-primary);
+      flex-shrink: 0;
+    }
+
+    .nav-badge {
+      margin-left: auto;
+      font-size: 0.71rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--bg-champagne);
+      color: var(--gold-deep);
+      border: 1px solid var(--border-gold);
+    }
+
+    .nav-badge-admin {
+      margin-left: auto;
+      font-size: 0.67rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--warning-bg);
+      color: var(--warning-text);
+      border: 1px solid var(--warning-border);
+    }
+
+    .nav-badge-admin.unlocked {
+      background: var(--success-bg);
+      color: var(--success-text);
+      border-color: var(--success-border);
+    }
+
+    .sidebar-footer-card {
+      margin-top: 20px;
+      padding: 14px;
+      border-radius: var(--radius-lg);
+      background: var(--bg-ivory);
+      border: 1px solid var(--border-gold);
+      text-align: center;
+    }
+
+    .main-area {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    /* ==========================================================================
+       4. TOPBAR & BUTTONS
+       ========================================================================== */
+    .topbar {
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-gold);
+      padding: 18px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      position: sticky;
+      top: 0;
+      z-index: 30;
+    }
+
+    .topbar-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      background: var(--bg-pure);
+      border: 1px solid var(--border-gold);
+      border-radius: 10px;
+      padding: 9px 11px;
+      color: var(--gold-deep);
+      cursor: pointer;
+    }
+
+    .topbar-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: var(--text-espresso);
+      line-height: 1.2;
+    }
+
+    .topbar-subtitle {
+      font-size: 0.81rem;
+      color: var(--text-muted);
+    }
+
+    .topbar-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: var(--bg-ivory);
+      border: 1px solid var(--border-gold);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-charcoal);
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #2E8B57;
+    }
+
+    .status-pill.admin-active {
+      background: linear-gradient(135deg, rgba(184, 138, 62, 0.14) 0%, rgba(232, 202, 126, 0.22) 100%);
+      border-color: var(--border-gold-strong);
+      color: var(--gold-deep);
+    }
+
+    .status-pill.admin-active .status-dot {
+      background: #B88A3E;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: none;
+      background: linear-gradient(135deg, #B88A3E 0%, #8A611F 100%);
+      color: #FFFFFF;
+      font-family: inherit;
+      font-size: 0.83rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 6px 18px rgba(138, 97, 31, 0.22);
+      transition: var(--transition);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 10px 24px rgba(138, 97, 31, 0.3);
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border-gold-strong);
+      background: var(--bg-pure);
+      color: var(--gold-deep);
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .btn-outline:hover {
+      background: var(--bg-champagne);
+    }
+
+    .btn-danger-sm {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid #E5A9A9;
+      background: #FDF3F3;
+      color: #9E2A2B;
+      font-family: inherit;
+      font-size: 0.76rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .btn-danger-sm:hover {
+      background: #9E2A2B;
+      color: #FFFFFF;
+      border-color: #9E2A2B;
+    }
+
+    /* ==========================================================================
+       5. CONTENT-BEREICHE, KPI-KARTEN & PANELS
+       ========================================================================== */
+    .content-container {
+      padding: 28px 32px 48px;
+      max-width: 1380px;
+      width: 100%;
+      margin: 0 auto;
       flex: 1;
     }
 
-    .stats-grid {
+    .view-section {
+      display: none;
+      animation: fadeSection 0.35s ease;
+    }
+
+    .view-section.active {
+      display: block;
+    }
+
+    @keyframes fadeSection {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .kpi-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 1.25rem;
-      margin-bottom: 2rem;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-bottom: 24px;
     }
 
-    .stat-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.25rem;
+    .kpi-card {
+      background: var(--bg-pure);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-lg);
+      padding: 20px 22px;
+      box-shadow: var(--shadow-soft);
+      transition: var(--transition);
     }
 
-    .stat-card p {
-      color: var(--muted);
-      font-size: 0.85rem;
-      margin-bottom: 0.5rem;
+    .kpi-card:hover {
+      border-color: var(--gold-primary);
+      box-shadow: var(--shadow-card);
     }
 
-    .stat-card h2 {
-      font-size: 1.75rem;
-      font-weight: 700;
-    }
-
-    .toolbar {
+    .kpi-header {
       display: flex;
-      justify-content: space-between;
       align-items: center;
-      gap: 1rem;
-      margin-bottom: 1.25rem;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+
+    .kpi-label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .kpi-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--bg-ivory);
+      border: 1px solid var(--border-gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold-primary);
+    }
+
+    .kpi-value {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.95rem;
+      font-weight: 700;
+      color: var(--text-espresso);
+      line-height: 1.15;
+      margin-bottom: 6px;
+    }
+
+    .kpi-trend {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .trend-up {
+      background: var(--success-bg);
+      color: var(--success-text);
+    }
+
+    .trend-neutral {
+      background: var(--bg-champagne);
+      color: var(--gold-deep);
+    }
+
+    .panel-card {
+      background: var(--bg-pure);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-xl);
+      padding: 24px 26px;
+      box-shadow: var(--shadow-soft);
+      margin-bottom: 24px;
+    }
+
+    .panel-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
       flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .panel-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--text-espresso);
+    }
+
+    .panel-subtitle {
+      font-size: 0.83rem;
+      color: var(--text-muted);
+    }
+
+    .overview-grid {
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 24px;
+    }
+
+    .pill-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-pill {
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border-gold);
+      background: var(--bg-ivory);
+      color: var(--text-charcoal);
+      font-family: inherit;
+      font-size: 0.79rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .filter-pill:hover {
+      border-color: var(--gold-primary);
+      color: var(--gold-deep);
+    }
+
+    .filter-pill.active {
+      background: linear-gradient(135deg, #B88A3E 0%, #8A611F 100%);
+      color: #FFFFFF;
+      border-color: transparent;
+    }
+
+    .timeline-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .timeline-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 13px 15px;
+      border-radius: var(--radius-md);
+      background: var(--bg-ivory);
+      border: 1px solid rgba(184, 138, 62, 0.18);
+    }
+
+    .date-badge {
+      min-width: 52px;
+      padding: 7px 8px;
+      border-radius: 10px;
+      background: var(--bg-pure);
+      border: 1px solid var(--border-gold-strong);
+      text-align: center;
+    }
+
+    .date-day {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--gold-deep);
+      line-height: 1.1;
+    }
+
+    .date-month {
+      font-size: 0.66rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+    }
+
+    .timeline-title {
+      font-size: 0.89rem;
+      font-weight: 700;
+      color: var(--text-espresso);
+    }
+
+    .timeline-meta {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    /* ==========================================================================
+       6. IMMOBILIEN-PORTFOLIO KARTEN
+       ========================================================================== */
+    .filter-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 22px;
     }
 
     .search-input {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      color: var(--text);
-      padding: 0.65rem 1rem;
-      border-radius: 8px;
-      width: 280px;
-      max-width: 100%;
+      padding: 9px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border-gold-strong);
+      background: var(--bg-pure);
+      color: var(--text-espresso);
+      font-family: inherit;
+      font-size: 0.84rem;
+      min-width: 240px;
       outline: none;
     }
 
     .search-input:focus {
-      border-color: var(--accent);
+      border-color: var(--gold-primary);
+      box-shadow: 0 0 0 3px rgba(184, 138, 62, 0.12);
     }
 
-    .btn-primary {
-      background: var(--accent);
-      color: #fff;
-      border: none;
-      padding: 0.65rem 1.2rem;
-      border-radius: 8px;
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 22px;
+    }
+
+    .property-card {
+      background: var(--bg-pure);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: var(--shadow-soft);
+      transition: var(--transition);
+    }
+
+    .property-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--gold-primary);
+      box-shadow: var(--shadow-card);
+    }
+
+    .property-banner {
+      position: relative;
+      padding: 18px 20px;
+      background: linear-gradient(135deg, #FAF8F5 0%, #F1ECE2 100%);
+      border-bottom: 1px solid var(--border-gold);
+      min-height: 112px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+    }
+
+    .property-banner-pattern {
+      position: absolute;
+      right: 12px;
+      bottom: -8px;
+      opacity: 0.16;
+      pointer-events: none;
+    }
+
+    .property-tags {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      z-index: 1;
+    }
+
+    .tag-type {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--bg-pure);
+      color: var(--gold-deep);
+      border: 1px solid var(--border-gold);
+    }
+
+    .tag-status {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .status-vermietet {
+      background: var(--success-bg);
+      color: var(--success-text);
+    }
+
+    .status-verkauf {
+      background: var(--warning-bg);
+      color: var(--warning-text);
+    }
+
+    .status-eigennutzung {
+      background: var(--bg-champagne);
+      color: var(--gold-deep);
+    }
+
+    .property-body {
+      padding: 20px;
+    }
+
+    .property-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.32rem;
+      font-weight: 700;
+      color: var(--text-espresso);
+      margin-bottom: 4px;
+    }
+
+    .property-location {
+      font-size: 0.81rem;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    .property-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(184, 138, 62, 0.18);
+    }
+
+    .metric-lbl {
+      display: block;
+      font-size: 0.69rem;
+      color: var(--text-muted);
+    }
+
+    .metric-val {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text-espresso);
+    }
+
+    /* ==========================================================================
+       7. FINANZIERUNGSRECHNER & TABELLEN
+       ========================================================================== */
+    .finance-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 24px;
+      margin-bottom: 24px;
+    }
+
+    .slider-block {
+      margin-bottom: 20px;
+    }
+
+    .slider-label-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+      font-size: 0.86rem;
       font-weight: 600;
+    }
+
+    .slider-val-badge {
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: var(--bg-ivory);
+      border: 1px solid var(--border-gold-strong);
+      color: var(--gold-deep);
+      font-weight: 700;
+    }
+
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--gold-primary);
       cursor: pointer;
-      transition: opacity 0.2s;
+      height: 6px;
     }
 
-    .btn-primary:hover {
-      opacity: 0.9;
+    .calc-result-box {
+      background: linear-gradient(145deg, #FAF8F5 0%, #F3EFE8 100%);
+      border: 1px solid var(--border-gold-strong);
+      border-radius: var(--radius-xl);
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
     }
 
-    .table-wrapper {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
+    .calc-monthly-amount {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 2.75rem;
+      font-weight: 700;
+      color: var(--gold-deep);
+      line-height: 1.1;
+      margin: 8px 0 18px;
+    }
+
+    .share-bar-wrap {
+      height: 12px;
+      border-radius: 999px;
+      background: #E7DFD2;
+      overflow: hidden;
+      display: flex;
+      margin: 10px 0 8px;
+    }
+
+    .share-bar-interest {
+      background: #C9A258;
+      height: 100%;
+      transition: width 0.3s ease;
+    }
+
+    .share-bar-principal {
+      background: #7A5418;
+      height: 100%;
+      transition: width 0.3s ease;
+    }
+
+    .table-responsive {
+      width: 100%;
       overflow-x: auto;
     }
 
-    table {
+    .data-table {
       width: 100%;
       border-collapse: collapse;
+      font-size: 0.86rem;
+    }
+
+    .data-table th {
       text-align: left;
-    }
-
-    th, td {
-      padding: 1rem 1.25rem;
-      border-bottom: 1px solid var(--border);
-    }
-
-    th {
-      color: var(--muted);
-      font-size: 0.8rem;
+      padding: 12px 14px;
+      background: var(--bg-ivory);
+      color: var(--text-muted);
+      font-size: 0.74rem;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.07em;
+      border-bottom: 1px solid var(--border-gold);
     }
 
-    tr:last-child td {
-      border-bottom: none;
+    .data-table td {
+      padding: 14px;
+      border-bottom: 1px solid rgba(184, 138, 62, 0.14);
+      color: var(--text-espresso);
     }
 
-    tr:hover td {
-      background: var(--surface-hover);
+    /* ==========================================================================
+       8. VERWALTUNG, INFO, IMPRESSUM & ADMIN-BEREICH
+       ========================================================================== */
+    .management-grid,
+    .pillars-grid,
+    .legal-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
     }
 
-    .badge {
-      padding: 0.25rem 0.65rem;
-      border-radius: 999px;
-      font-size: 0.75rem;
-      font-weight: 600;
+    .task-list,
+    .doc-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
     }
 
-    .badge-active {
-      background: rgba(16, 185, 129, 0.15);
-      color: var(--success);
+    .task-item,
+    .doc-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      background: var(--bg-ivory);
+      border: 1px solid rgba(184, 138, 62, 0.2);
     }
 
-    .badge-pending {
-      background: rgba(245, 158, 11, 0.15);
-      color: var(--warning);
+    .task-left,
+    .doc-info {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
     }
 
-    .btn-delete {
-      background: transparent;
-      border: 1px solid var(--border);
-      color: var(--muted);
-      padding: 0.3rem 0.6rem;
+    .task-checkbox {
+      width: 22px;
+      height: 22px;
       border-radius: 6px;
+      border: 1.5px solid var(--gold-primary);
+      background: var(--bg-pure);
+      display: flex;
+      align-items: center;
+      justify-content: center;
       cursor: pointer;
+      flex-shrink: 0;
+      margin-top: 2px;
+      color: #FFFFFF;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .task-checkbox.readonly {
+      cursor: default;
+      opacity: 0.65;
+      border-color: rgba(184, 138, 62, 0.45);
+    }
+
+    .task-item.completed .task-checkbox {
+      background: var(--gold-primary);
+    }
+
+    .task-item.completed .task-name {
+      text-decoration: line-through;
+      color: var(--text-muted);
+    }
+
+    .task-name {
+      font-size: 0.89rem;
+      font-weight: 700;
+      color: var(--text-espresso);
+    }
+
+    .task-sub {
+      font-size: 0.77rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .doc-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: var(--bg-pure);
+      border: 1px solid var(--border-gold-strong);
+      color: var(--gold-deep);
+      font-size: 0.7rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .pillar-card,
+    .legal-block {
+      background: var(--bg-ivory);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-lg);
+      padding: 20px 22px;
+    }
+
+    .pillar-num {
+      font-size: 0.73rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--gold-deep);
+      text-transform: uppercase;
+    }
+
+    .pillar-card h3,
+    .legal-block h3 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--text-espresso);
+      margin: 4px 0 8px;
+    }
+
+    .pillar-card p,
+    .legal-block p {
+      font-size: 0.87rem;
+      color: var(--text-charcoal);
+      line-height: 1.65;
+    }
+
+    .readonly-notice-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: var(--bg-ivory);
+      border: 1px solid var(--border-gold);
+      font-size: 0.77rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    /* Admin-Bereich */
+    .admin-login-wrapper {
+      max-width: 480px;
+      margin: 24px auto;
+      background: var(--bg-pure);
+      border: 1px solid var(--border-gold-strong);
+      border-radius: var(--radius-xl);
+      padding: 34px 32px;
+      box-shadow: var(--shadow-card);
+      text-align: center;
+    }
+
+    .admin-lock-badge {
+      width: 60px;
+      height: 60px;
+      margin: 0 auto 16px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, rgba(184, 138, 62, 0.14) 0%, rgba(232, 202, 126, 0.22) 100%);
+      border: 1px solid var(--border-gold-strong);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold-deep);
+    }
+
+    .admin-banner-bar {
+      background: linear-gradient(135deg, #FAF8F5 0%, #F3EFE8 100%);
+      border: 1px solid var(--border-gold-strong);
+      border-radius: var(--radius-xl);
+      padding: 20px 24px;
+      margin-bottom: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .admin-subtabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    .admin-subtab-btn {
+      padding: 9px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border-gold);
+      background: var(--bg-pure);
+      color: var(--text-charcoal);
+      font-family: inherit;
+      font-size: 0.83rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .admin-subtab-btn:hover {
+      border-color: var(--gold-primary);
+      color: var(--gold-deep);
+    }
+
+    .admin-subtab-btn.active {
+      background: linear-gradient(135deg, #B88A3E 0%, #8A611F 100%);
+      color: #FFFFFF;
+      border-color: transparent;
+    }
+
+    .admin-panel-view {
+      display: none;
+    }
+
+    .admin-panel-view.active {
+      display: block;
+    }
+
+    .admin-two-col {
+      display: grid;
+      grid-template-columns: 1fr 1.35fr;
+      gap: 24px;
+    }
+
+    /* ==========================================================================
+       9. FORMULARE, MODALS, TOAST & FOOTER
+       ========================================================================== */
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-label {
+      display: block;
       font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-charcoal);
+      margin-bottom: 6px;
     }
 
-    .btn-delete:hover {
-      border-color: #ef4444;
-      color: #ef4444;
+    .form-control {
+      width: 100%;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border-gold-strong);
+      background: var(--bg-pure);
+      color: var(--text-espresso);
+      font-family: inherit;
+      font-size: 0.86rem;
+      outline: none;
     }
 
-    /* Modal */
+    .form-control:focus {
+      border-color: var(--gold-primary);
+      box-shadow: 0 0 0 3px rgba(184, 138, 62, 0.12);
+    }
+
     .modal-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(0, 0, 0, 0.7);
+      background: rgba(31, 28, 24, 0.45);
+      backdrop-filter: blur(4px);
       display: none;
-      place-items: center;
-      padding: 1rem;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 900;
     }
 
     .modal-backdrop.open {
-      display: grid;
-    }
-
-    .modal {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.5rem;
-      width: 100%;
-      max-width: 420px;
-    }
-
-    .modal h3 {
-      margin-bottom: 1rem;
-    }
-
-    .form-group {
-      margin-bottom: 1rem;
-    }
-
-    .form-group label {
-      display: block;
-      font-size: 0.85rem;
-      color: var(--muted);
-      margin-bottom: 0.35rem;
-    }
-
-    .form-group input, .form-group select {
-      width: 100%;
-      padding: 0.6rem;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background: var(--bg);
-      color: var(--text);
-    }
-
-    .modal-actions {
       display: flex;
-      justify-content: flex-end;
-      gap: 0.75rem;
-      margin-top: 1.25rem;
     }
 
-    footer {
-      text-align: center;
-      padding: 1.5rem;
-      color: var(--muted);
+    .modal-box {
+      background: var(--bg-pure);
+      border: 1px solid var(--border-gold-strong);
+      border-radius: var(--radius-xl);
+      max-width: 540px;
+      width: 100%;
+      padding: 26px 28px;
+      box-shadow: 0 24px 60px rgba(31, 28, 24, 0.22);
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 14px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border-gold);
+    }
+
+    .modal-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+    }
+
+    .modal-close {
+      background: var(--bg-ivory);
+      border: 1px solid var(--border-gold);
+      border-radius: 50%;
+      width: 32px;
+      height: 32px;
+      cursor: pointer;
+      color: var(--text-charcoal);
+      font-weight: 700;
+    }
+
+    .toast-box {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: var(--bg-pure);
+      border: 1px solid var(--gold-primary);
+      border-left: 4px solid var(--gold-primary);
+      border-radius: 12px;
+      padding: 14px 18px;
+      box-shadow: 0 14px 35px rgba(31, 28, 24, 0.14);
       font-size: 0.85rem;
-      border-top: 1px solid var(--border);
+      font-weight: 600;
+      color: var(--text-espresso);
+      z-index: 1200;
+      transform: translateY(20px);
+      opacity: 0;
+      pointer-events: none;
+      transition: var(--transition);
+    }
+
+    .toast-box.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    .dashboard-footer {
+      background: var(--bg-pure);
+      border-top: 1px solid var(--border-gold);
+      padding: 18px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .footer-links {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .footer-link-btn {
+      background: none;
+      border: none;
+      color: var(--gold-deep);
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .footer-link-btn:hover {
+      text-decoration: underline;
+    }
+
+    .sidebar-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(31, 28, 24, 0.35);
+      z-index: 35;
+    }
+
+    .sidebar-backdrop.open {
+      display: block;
+    }
+
+    /* ==========================================================================
+       10. RESPONSIVE ANPASSUNG (TABLET & SMARTPHONE)
+       ========================================================================== */
+    @media (max-width: 1120px) {
+      .kpi-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .overview-grid,
+      .finance-grid,
+      .management-grid,
+      .pillars-grid,
+      .legal-grid,
+      .admin-two-col {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 860px) {
+      .sidebar {
+        position: fixed;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        transform: translateX(-100%);
+      }
+
+      .sidebar.open {
+        transform: translateX(0);
+      }
+
+      .mobile-menu-btn {
+        display: inline-flex;
+      }
+
+      .topbar,
+      .content-container,
+      .dashboard-footer {
+        padding-left: 18px;
+        padding-right: 18px;
+      }
+    }
+
+    @media (max-width: 540px) {
+      .kpi-grid {
+        grid-template-columns: 1fr;
+      }
     }
   </style>
 </head>
 <body>
 
-  <header>
-    <div class="brand">
-      <div class="brand-logo">AC</div>
+  <!-- ========================================================================
+       ZENTRALE SVG-DEFINITION DES GOLDENEN AKCEL-MONOGRAMMS
+       ======================================================================== -->
+  <svg width="0" height="0" style="position:absolute; visibility:hidden;" aria-hidden="true">
+    <defs>
+      <linearGradient id="akcelGoldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#8A611F" />
+        <stop offset="30%" stop-color="#D4AF37" />
+        <stop offset="55%" stop-color="#F2D98D" />
+        <stop offset="80%" stop-color="#B88A3E" />
+        <stop offset="100%" stop-color="#7D5417" />
+      </linearGradient>
+
+      <symbol id="akcel-monogram" viewBox="0 0 240 240">
+        <!-- Äußerer linker & oberer Rahmen -->
+        <path d="M 28 220 L 28 24 L 212 24 L 212 38 L 42 38 L 42 220 Z" fill="url(#akcelGoldGrad)" />
+        <!-- Innerer linker Pfeiler & Querriegel -->
+        <path d="M 64 220 L 64 56 C 112 68 144 108 164 162 C 176 192 192 204 202 206 L 202 48 L 214 38 L 214 220 C 178 218 156 194 142 156 C 126 112 104 82 78 72 L 78 220 Z" fill="url(#akcelGoldGrad)" />
+        <!-- Horizontaler Balken -->
+        <path d="M 42 122 L 136 122 L 132 135 L 42 135 Z" fill="url(#akcelGoldGrad)" />
+        <!-- Rechter Quer-Akzent -->
+        <path d="M 156 122 L 174 122 L 174 135 L 160 135 Z" fill="url(#akcelGoldGrad)" />
+        <!-- Unterer innerer Pfeiler -->
+        <path d="M 94 146 L 108 146 L 108 220 L 94 220 Z" fill="url(#akcelGoldGrad)" />
+        <!-- Geschwungener M-/Dach-Bogen rechts oben -->
+        <path d="M 94 46 C 122 54 144 74 158 96 C 172 74 190 56 212 44 L 212 60 C 190 74 172 94 158 118 C 142 94 122 72 94 62 Z" fill="url(#akcelGoldGrad)" />
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- ========================================================================
+       REINWEISSES INTRO-OVERLAY BEIM BETRETEN DER WEBSITE
+       ======================================================================== -->
+  <div class="intro-overlay" id="introOverlay" role="dialog" aria-label="AKCEL CAPITAL Intro">
+    <div class="intro-logo-stage" id="introLogoStage">
+      <svg width="150" height="150" viewBox="0 0 240 240" aria-hidden="true">
+        <use href="#akcel-monogram" />
+      </svg>
+      <div class="font-serif-editorial" style="font-size: clamp(2.4rem, 5vw, 3.4rem); font-weight: 700; letter-spacing: 0.24em; padding-left: 0.24em; background: linear-gradient(135deg, #8A611F 0%, #D4AF37 50%, #8A611F 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-top: 10px; line-height: 1.05;">
+        AKCEL
+      </div>
+      <div style="display:flex; align-items:center; justify-content:center; gap:16px; width:min(420px, 86vw); margin-top:6px;">
+        <span style="height:2px; flex:1; background:linear-gradient(90deg, transparent 0%, #B88A3E 100%);"></span>
+        <span style="font-size:0.95rem; font-weight:700; letter-spacing:0.48em; padding-left:0.48em; color:#8A611F;">CAPITAL</span>
+        <span style="height:2px; flex:1; background:linear-gradient(90deg, #B88A3E 0%, transparent 100%);"></span>
+      </div>
+      <div style="font-size:0.74rem; font-weight:600; letter-spacing:0.22em; padding-left:0.22em; color:#6E665D; margin-top:12px; text-transform:uppercase;">
+        IMMOBILIEN &bull; FINANZIERUNG &bull; VERWALTUNG
+      </div>
+    </div>
+    <button type="button" class="intro-skip-btn" onclick="finishIntro()">Intro überspringen →</button>
+  </div>
+
+  <!-- Mobile Sidebar Backdrop -->
+  <div class="sidebar-backdrop" id="sidebarBackdrop" onclick="toggleMobileSidebar(false)"></div>
+
+  <!-- ========================================================================
+       HAUPT-DASHBOARD SHELL
+       ======================================================================== -->
+  <div class="app-shell" id="appShell">
+
+    <!-- LINKE NAVIGATION / SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
       <div>
-        <h1>Akcel Capital</h1>
-        <span>Kundenverwaltungs-Dashboard</span>
-      </div>
-    </div>
-  </header>
+        <div class="sidebar-brand">
+          <svg width="68" height="68" viewBox="0 0 240 240" aria-hidden="true">
+            <use href="#akcel-monogram" />
+          </svg>
+          <div class="brand-wordmark">AKCEL</div>
+          <div class="brand-capital-row">
+            <span class="brand-line-left"></span>
+            <span class="brand-capital-text">CAPITAL</span>
+            <span class="brand-line-right"></span>
+          </div>
+          <div class="brand-subline">IMMOBILIEN &bull; FINANZIERUNG &bull; VERWALTUNG</div>
+        </div>
 
-  <main>
-    <section class="stats-grid">
-      <div class="stat-card">
-        <p>Aktive Kunden</p>
-        <h2 id="stat-clients">0</h2>
-      </div>
-      <div class="stat-card">
-        <p>Verwaltetes Kapital</p>
-        <h2 id="stat-capital">0 €</h2>
-      </div>
-      <div class="stat-card">
-        <p>Offene Prüfungen</p>
-        <h2 id="stat-pending">0</h2>
-      </div>
-    </section>
+        <div class="sidebar-section-label">Mandanten-Portal</div>
+        <nav class="nav-menu">
+          <button class="nav-item active" data-view="uebersicht" onclick="switchView('uebersicht', this)">
+            <span class="nav-item-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="7" height="7"></rect>
+                <rect x="14" y="3" width="7" height="7"></rect>
+                <rect x="14" y="14" width="7" height="7"></rect>
+                <rect x="3" y="14" width="7" height="7"></rect>
+              </svg>
+            </span>
+            <span>Übersicht</span>
+          </button>
 
-    <div class="toolbar">
-      <input type="text" id="searchInput" class="search-input" placeholder="Kunde suchen...">
-      <button class="btn-primary" onclick="openModal()">+ Neuer Kunde</button>
-    </div>
+          <button class="nav-item" data-view="immobilien" onclick="switchView('immobilien', this)">
+            <span class="nav-item-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+              </svg>
+            </span>
+            <span>01 | Immobilien</span>
+            <span class="nav-badge" id="propertyCountBadge">4</span>
+          </button>
 
-    <div class="table-wrapper">
-      <table>
-        <thead>
-          <tr>
-            <th>Kunde</th>
-            <th>E-Mail</th>
-            <th>Kapital</th>
-            <th>Status</th>
-            <th>Aktion</th>
-          </tr>
-        </thead>
-        <tbody id="clientTableBody"></tbody>
-      </table>
-    </div>
-  </main>
+          <button class="nav-item" data-view="finanzierung" onclick="switchView('finanzierung', this)">
+            <span class="nav-item-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="12" y1="1" x2="12" y2="23"></line>
+                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+              </svg>
+            </span>
+            <span>02 &amp; 03 | Finanzierung</span>
+          </button>
 
-  <footer>
-    &copy; 2026 Akcel Capital – Kundenverwaltung &amp; Portfolio-Management
-  </footer>
+          <button class="nav-item" data-view="verwaltung" onclick="switchView('verwaltung', this)">
+            <span class="nav-item-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9 11l3 3L22 4"></path>
+                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+              </svg>
+            </span>
+            <span>04 | Verwaltung</span>
+            <span class="nav-badge" id="openTasksBadge">3</span>
+          </button>
+        </nav>
 
-  <!-- Modal zum Hinzufügen -->
-  <div class="modal-backdrop" id="modalBackdrop">
-    <div class="modal">
-      <h3>Neuen Kunden anlegen</h3>
-      <div class="form-group">
-        <label>Name / Firma</label>
-        <input type="text" id="clientName" placeholder="z. B. Max Mustermann">
+        <div class="sidebar-section-label">Unternehmen &amp; Rechtliches</div>
+        <nav class="nav-menu">
+          <button class="nav-item" data-view="info" onclick="switchView('info', this)">
+            <span class="nav-item-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="16" x2="12" y2="12"></line>
+                <line x1="12" y1="8" x2="12.01" y2="8"></line>
+              </svg>
+            </span>
+            <span>05 | Info &amp; Kontakt</span>
+          </button>
+
+          <button class="nav-item" data-view="impressum" onclick="switchView('impressum', this)">
+            <span class="nav-item-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </span>
+            <span>06 | Impressum</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-section-label">Verwaltung &amp; System</div>
+        <nav class="nav-menu">
+          <button class="nav-item" data-view="admin" onclick="switchView('admin', this)">
+            <span class="nav-item-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+            </span>
+            <span>07 | Admin-Bereich</span>
+            <span class="nav-badge-admin" id="adminStatusBadge">Gesperrt</span>
+          </button>
+        </nav>
       </div>
-      <div class="form-group">
-        <label>E-Mail</label>
-        <input type="email" id="clientEmail" placeholder="kunde@beispiel.de">
+
+      <div class="sidebar-footer-card">
+        <div style="font-size:0.75rem; font-weight:700; color:var(--gold-deep);">Persönliche Betreuung</div>
+        <p style="font-size:0.74rem; color:var(--text-muted); margin:4px 0 10px;">Ein Ansprechpartner. Viele Möglichkeiten.</p>
+        <button class="btn-outline" style="width:100%; justify-content:center; font-size:0.77rem;" onclick="openRequestModal('Persönliches Beratungsgespräch')">Termin vereinbaren</button>
       </div>
-      <div class="form-group">
-        <label>Kapital (€)</label>
-        <input type="number" id="clientCapital" placeholder="25000">
-      </div>
-      <div class="form-group">
-        <label>Status</label>
-        <select id="clientStatus">
-          <option value="Aktiv">Aktiv</option>
-          <option value="Ausstehend">Ausstehend</option>
-        </select>
-      </div>
-      <div class="modal-actions">
-        <button class="btn-delete" onclick="closeModal()">Abbrechen</button>
-        <button class="btn-primary" onclick="addClient()">Speichern</button>
-      </div>
+    </aside>
+
+    <!-- RECHTER HAUPTBEREICH -->
+    <div class="main-area">
+      <!-- TOPBAR -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="mobile-menu-btn" onclick="toggleMobileSidebar()" aria-label="Menü öffnen">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+          <div>
+            <h1 class="topbar-title" id="topbarTitle">Gesamtübersicht &amp; Vermögensstatus</h1>
+            <p class="topbar-subtitle" id="topbarSubtitle">Immobilien &bull; Finanzierung &bull; Verwaltung — Alles aus einer Hand</p>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <div class="status-pill" id="roleStatusPill">
+            <span class="status-dot"></span>
+            <span id="roleStatusText">Kundenansicht · Schreibgeschützt</span>
+          </div>
+          <button class="btn-outline" id="topbarNewTaskBtn" style="display:none;" onclick="openTaskModal()">+ Neue Aufgabe</button>
+          <button class="btn-primary" onclick="openRequestModal('Neue Finanzierungs- oder Objektanfrage')">+ Neue Anfrage</button>
+        </div>
+      </header>
+
+      <!-- HAUPTINHALT DER 7 BEREICHE -->
+      <main class="content-container">
+
+        <!-- ====================================================================
+             BEREICH 1: GESAMTÜBERSICHT
+             ==================================================================== -->
+        <section class="view-section active" id="view-uebersicht">
+          <div class="kpi-grid">
+            <div class="kpi-card">
+              <div class="kpi-header">
+                <span class="kpi-label">Immobilienwert Gesamt</span>
+                <span class="kpi-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                  </svg>
+                </span>
+              </div>
+              <div class="kpi-value" id="kpiTotalPropertyValue">2.640.000 €</div>
+              <span class="kpi-trend trend-up" id="kpiPropertyCountSub">4 Objekte im Portfolio</span>
+            </div>
+
+            <div class="kpi-card">
+              <div class="kpi-header">
+                <span class="kpi-label">Laufende Finanzierungen</span>
+                <span class="kpi-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="7" width="20" height="14" rx="2"></rect>
+                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                  </svg>
+                </span>
+              </div>
+              <div class="kpi-value" id="kpiTotalDebtValue">912.400 €</div>
+              <span class="kpi-trend trend-neutral" id="kpiLoanCountSub">3 aktive Finanzierungsverträge</span>
+            </div>
+
+            <div class="kpi-card">
+              <div class="kpi-header">
+                <span class="kpi-label">Monatliche Mieterträge</span>
+                <span class="kpi-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                    <polyline points="17 6 23 6 23 12"></polyline>
+                  </svg>
+                </span>
+              </div>
+              <div class="kpi-value" id="kpiMonthlyRentValue">7.680 €</div>
+              <span class="kpi-trend trend-up">100 % Vermietungsquote</span>
+            </div>
+
+            <div class="kpi-card">
+              <div class="kpi-header">
+                <span class="kpi-label">Offene Verwaltungsaufgaben</span>
+                <span class="kpi-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                  </svg>
+                </span>
+              </div>
+              <div class="kpi-value" id="kpiOpenTasksValue">3 Vorgänge</div>
+              <span class="kpi-trend trend-neutral">WEG- &amp; Mietverwaltung</span>
+            </div>
+          </div>
+
+          <div class="overview-grid">
+            <!-- Verlaufsdiagramm -->
+            <div class="panel-card">
+              <div class="panel-header">
+                <div>
+                  <h2 class="panel-title">Wert- &amp; Ertragsentwicklung 2026</h2>
+                  <p class="panel-subtitle">Interaktive Jahresübersicht Ihres Portfolios</p>
+                </div>
+                <div class="pill-group" id="chartMetricTabs">
+                  <button class="filter-pill active" onclick="switchChartMetric('vermoegen', this)">Immobilienwert</button>
+                  <button class="filter-pill" onclick="switchChartMetric('miete', this)">Mieterträge</button>
+                  <button class="filter-pill" onclick="switchChartMetric('tilgung', this)">Restschuld</button>
+                </div>
+              </div>
+              <svg id="portfolioChartSvg" viewBox="0 0 680 240" style="width:100%; height:auto; display:block;"></svg>
+            </div>
+
+            <!-- Termine & Fristen -->
+            <div class="panel-card">
+              <div class="panel-header">
+                <div>
+                  <h2 class="panel-title">Aktuelle Termine &amp; Meilensteine</h2>
+                  <p class="panel-subtitle">Wichtige Fristen aus Finanzierung &amp; Verwaltung</p>
+                </div>
+              </div>
+              <div class="timeline-list">
+                <div class="timeline-item">
+                  <div class="date-badge">
+                    <div class="date-day">20</div>
+                    <div class="date-month">DEZ</div>
+                  </div>
+                  <div>
+                    <div class="timeline-title">Eigentümerversammlung &amp; Wirtschaftsplan</div>
+                    <div class="timeline-meta">WEG Residenz am Park · Tagesordnung versendet</div>
+                  </div>
+                </div>
+                <div class="timeline-item">
+                  <div class="date-badge">
+                    <div class="date-day">15</div>
+                    <div class="date-month">JAN</div>
+                  </div>
+                  <div>
+                    <div class="timeline-title">Forward-Check Anschlussfinanzierung</div>
+                    <div class="timeline-meta">Mehrfamilienhaus Südvorstadt · Konditionsvergleich</div>
+                  </div>
+                </div>
+                <div class="timeline-item">
+                  <div class="date-badge">
+                    <div class="date-day">01</div>
+                    <div class="date-month">FEB</div>
+                  </div>
+                  <div>
+                    <div class="timeline-title">Notartermin &amp; Objektübergabe</div>
+                    <div class="timeline-meta">Stadtvilla Rheinufer · Begleitung bis Vertragsabschluss</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ====================================================================
+             BEREICH 2: IMMOBILIEN & PORTFOLIO
+             ==================================================================== -->
+        <section class="view-section" id="view-immobilien">
+          <div class="filter-toolbar">
+            <div class="pill-group" id="propertyFilterPills">
+              <button class="filter-pill active" id="allPropsFilterBtn" onclick="filterProperties('alle', this)">Alle Objekte (4)</button>
+              <button class="filter-pill" onclick="filterProperties('Kapitalanlage', this)">Kapitalanlage</button>
+              <button class="filter-pill" onclick="filterProperties('Wohnimmobilie', this)">Wohnimmobilie</button>
+              <button class="filter-pill" onclick="filterProperties('Gewerbeimmobilie', this)">Gewerbeimmobilie</button>
+            </div>
+            <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+              <span class="readonly-notice-pill" id="propReadonlyNotice">🔒 Schreibgeschützte Kundenansicht</span>
+              <input type="search" class="search-input" id="propertySearch" placeholder="Objekt oder Standort suchen..." oninput="renderProperties()" />
+            </div>
+          </div>
+
+          <div class="portfolio-grid" id="portfolioGrid"></div>
+        </section>
+
+        <!-- ====================================================================
+             BEREICH 3: IMMOBILIEN- & PRIVATFINANZIERUNG
+             ==================================================================== -->
+        <section class="view-section" id="view-finanzierung">
+          <div class="finance-grid">
+            <!-- Rechner-Eingaben -->
+            <div class="panel-card" style="margin-bottom:0;">
+              <div class="panel-header">
+                <div>
+                  <h2 class="panel-title">Finanzierungs- &amp; Ratenrechner</h2>
+                  <p class="panel-subtitle">Berechnen Sie Ihre monatliche Rate für Immobilien- oder Privatfinanzierungen</p>
+                </div>
+                <div class="pill-group" id="calcModeGroup">
+                  <button class="filter-pill active" onclick="setCalcMode('bau', this)">Immobilienfinanzierung</button>
+                  <button class="filter-pill" onclick="setCalcMode('privat', this)">Privat- &amp; Fahrzeugkredit</button>
+                </div>
+              </div>
+
+              <div class="slider-block">
+                <div class="slider-label-row">
+                  <span>Gewünschter Darlehensbetrag</span>
+                  <span class="slider-val-badge" id="loanAmountLabel">380.000 €</span>
+                </div>
+                <input type="range" id="loanAmountRange" min="50000" max="1500000" step="5000" value="380000" oninput="recalculateFinance()" />
+              </div>
+
+              <div class="slider-block">
+                <div class="slider-label-row">
+                  <span>Gebundener Sollzinssatz p.a.</span>
+                  <span class="slider-val-badge" id="interestRateLabel">3,40 %</span>
+                </div>
+                <input type="range" id="interestRateRange" min="1.5" max="8.5" step="0.05" value="3.4" oninput="recalculateFinance()" />
+              </div>
+
+              <div class="slider-block" style="margin-bottom:6px;">
+                <div class="slider-label-row">
+                  <span id="amortizationTitle">Anfängliche Tilgung (%)</span>
+                  <span class="slider-val-badge" id="amortizationLabel">2,00 %</span>
+                </div>
+                <input type="range" id="amortizationRange" min="1.0" max="8.0" step="0.25" value="2.0" oninput="recalculateFinance()" />
+              </div>
+            </div>
+
+            <!-- Rechner-Ergebnis -->
+            <div class="calc-result-box">
+              <div>
+                <span style="font-size:0.74rem; font-weight:700; letter-spacing:0.15em; text-transform:uppercase; color:var(--gold-deep);">UNVERBINDLICHE MONATSRATE</span>
+                <div class="calc-monthly-amount" id="calcMonthlyRate">1.710,00 €</div>
+
+                <div style="display:flex; justify-content:space-between; font-size:0.78rem; font-weight:600; color:var(--text-charcoal);">
+                  <span id="interestShareLabel">Zinsanteil: 63 %</span>
+                  <span id="principalShareLabel">Tilgungsanteil: 37 %</span>
+                </div>
+                <div class="share-bar-wrap">
+                  <div class="share-bar-interest" id="interestShareBar" style="width:63%;"></div>
+                  <div class="share-bar-principal" id="principalShareBar" style="width:37%;"></div>
+                </div>
+
+                <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:18px; padding-top:14px; border-top:1px solid var(--border-gold);">
+                  <div>
+                    <div style="font-size:0.75rem; color:var(--text-muted);">Kalkulierte Gesamtlaufzeit</div>
+                    <div style="font-size:1rem; font-weight:700;" id="calcDurationText">ca. 28 Jahre</div>
+                  </div>
+                  <div>
+                    <div style="font-size:0.75rem; color:var(--text-muted);">Zinsaufwand gesamt (ca.)</div>
+                    <div style="font-size:1rem; font-weight:700;" id="calcTotalInterest">194.200 €</div>
+                  </div>
+                </div>
+              </div>
+
+              <button class="btn-primary" style="width:100%; justify-content:center; margin-top:20px;" onclick="sendCalcToRequest()">
+                Passende Bankangebote vergleichen →
+              </button>
+            </div>
+          </div>
+
+          <!-- Übersicht bestehender Finanzierungen -->
+          <div class="panel-card">
+            <div class="panel-header">
+              <div>
+                <h2 class="panel-title">Bestehende Finanzierungen &amp; Kreditverträge</h2>
+                <p class="panel-subtitle">Übersicht Ihrer laufenden Immobilien- und Privatfinanzierungen</p>
+              </div>
+              <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+                <span class="readonly-notice-pill" id="financeReadonlyNotice">🔒 Vertragsdaten schreibgeschützt</span>
+                <button class="btn-outline" onclick="openRequestModal('Umschuldung / Anschlussfinanzierung prüfen')">Umschuldung prüfen</button>
+              </div>
+            </div>
+
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Finanzierungsart &amp; Objekt</th>
+                    <th>Ursprungsbetrag</th>
+                    <th>Aktuelle Restschuld</th>
+                    <th>Sollzins</th>
+                    <th>Monatsrate</th>
+                    <th>Zinsbindung bis</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody id="loansTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ====================================================================
+             BEREICH 4: HAUS- & WEG-VERWALTUNG
+             ==================================================================== -->
+        <section class="view-section" id="view-verwaltung">
+          <div class="management-grid">
+            <div class="panel-card">
+              <div class="panel-header">
+                <div>
+                  <h2 class="panel-title">WEG- &amp; Mietverwaltungs-Aufgaben</h2>
+                  <p class="panel-subtitle">Kaufmännische, organisatorische und technische Objektbetreuung</p>
+                </div>
+                <span class="readonly-notice-pill" id="mgmtReadonlyBadge">🔒 Nur Verwaltung kann Status ändern</span>
+                <button class="btn-primary" id="mgmtAddTaskBtn" style="display:none;" onclick="openTaskModal()">+ Vorgang erfassen</button>
+              </div>
+
+              <div class="task-list" id="taskListContainer"></div>
+            </div>
+
+            <div class="panel-card">
+              <div class="panel-header">
+                <div>
+                  <h2 class="panel-title">Dokumenten-Center</h2>
+                  <p class="panel-subtitle">Wirtschaftspläne, Jahresabrechnungen &amp; Beschlussprotokolle</p>
+                </div>
+              </div>
+
+              <div class="doc-list" id="clientDocList"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ====================================================================
+             BEREICH 5: ÜBER AKCEL CAPITAL & KONTAKT
+             ==================================================================== -->
+        <section class="view-section" id="view-info">
+          <div class="panel-card">
+            <div class="panel-header">
+              <div>
+                <span style="font-size:0.74rem; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; color:var(--gold-deep);">IMMOBILIEN &bull; FINANZIERUNG &bull; VERWALTUNG</span>
+                <h2 class="panel-title" style="font-size:1.85rem; margin-top:4px;">Willkommen bei AKCEL CAPITAL</h2>
+                <p class="panel-subtitle">Alles aus einer Hand — Ein Ansprechpartner. Viele Möglichkeiten. Ein gemeinsames Ziel: Ihre Zukunft gestalten.</p>
+              </div>
+            </div>
+
+            <p style="font-size:0.93rem; color:var(--text-charcoal); line-height:1.75; margin-bottom:22px;">
+              Wir verbinden Immobilienvermittlung, Immobilienfinanzierung, Privatfinanzierung und professionelle Hausverwaltung unter einem Dach. Ob Sie eine Immobilie kaufen oder verkaufen möchten, eine passende Finanzierung suchen, Ihren nächsten Fahrzeugkauf finanzieren oder Ihre Immobilie professionell verwalten lassen möchten – wir begleiten Sie mit individuellen Lösungen und persönlicher Betreuung.
+            </p>
+
+            <div class="pillars-grid">
+              <div class="pillar-card">
+                <span class="pillar-num">01 | Immobilien</span>
+                <h3>Immobilien kaufen. Verkaufen. Werte schaffen.</h3>
+                <p>Immobilienvermittlung, Verkauf von Wohn- und Gewerbeimmobilien, Vermietung, gezielte Objektsuche, Immobilienbewertung sowie Kapitalanlageimmobilien mit persönlicher Begleitung bis zum Vertragsabschluss.</p>
+              </div>
+
+              <div class="pillar-card">
+                <span class="pillar-num">02 | Immobilienfinanzierung</span>
+                <h3>Die passende Finanzierung für Ihre Immobilienpläne.</h3>
+                <p>Baufinanzierung, Finanzierung von Eigentumswohnungen, Häusern und Mehrfamilienhäusern, Kapitalanlagefinanzierungen, Anschlussfinanzierungen, Umschuldungen sowie Modernisierungsfinanzierungen.</p>
+              </div>
+
+              <div class="pillar-card">
+                <span class="pillar-num">03 | Privatfinanzierung</span>
+                <h3>Finanzierungen für das Leben.</h3>
+                <p>Fahrzeugfinanzierungen (Neu- &amp; Gebrauchtwagen, Motorrad), Privatkredite zur freien Verwendung, Zusammenfassung bestehender Kreditverpflichtungen sowie individuelle Ratenkreditlösungen.</p>
+              </div>
+
+              <div class="pillar-card">
+                <span class="pillar-num">04 | Haus- &amp; Immobilienverwaltung</span>
+                <h3>Professionelle Verwaltung. Nachhaltiger Werterhalt.</h3>
+                <p>WEG-Verwaltung (Jahresabrechnungen, Wirtschaftspläne, Eigentümerversammlungen, Instandhaltungsmaßnahmen) sowie zuverlässige Mietverwaltung und direkte Mieterbetreuung.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="management-grid">
+            <div class="panel-card">
+              <div class="panel-header">
+                <div>
+                  <h2 class="panel-title">Direkte Nachricht senden</h2>
+                  <p class="panel-subtitle">Wir melden uns kurzfristig persönlich bei Ihnen zurück</p>
+                </div>
+              </div>
+              <form onsubmit="submitInlineContact(event)">
+                <div class="form-group">
+                  <label class="form-label" for="infoContactName">Ihr Name *</label>
+                  <input class="form-control" type="text" id="infoContactName" placeholder="Vor- und Nachname" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="infoContactEmail">E-Mail-Adresse oder Telefon *</label>
+                  <input class="form-control" type="text" id="infoContactEmail" placeholder="ihre@email.de / 0170 ..." required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="infoContactTopic">Gewünschter Leistungsbereich</label>
+                  <select class="form-control" id="infoContactTopic">
+                    <option value="01 | Immobilien (Kauf / Verkauf / Bewertung)">01 | Immobilien (Kauf / Verkauf / Bewertung)</option>
+                    <option value="02 | Immobilienfinanzierung / Baufinanzierung">02 | Immobilienfinanzierung / Baufinanzierung</option>
+                    <option value="03 | Privatfinanzierung / Fahrzeugkredit">03 | Privatfinanzierung / Fahrzeugkredit</option>
+                    <option value="04 | Haus- & WEG-Verwaltung">04 | Haus- &amp; WEG-Verwaltung</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="infoContactMsg">Ihre Nachricht *</label>
+                  <textarea class="form-control" id="infoContactMsg" rows="3" placeholder="Wie dürfen wir Sie unterstützen?" required></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Nachricht absenden</button>
+              </form>
+            </div>
+
+            <div class="panel-card">
+              <div class="panel-header">
+                <div>
+                  <h2 class="panel-title">Kontakt &amp; Erreichbarkeit</h2>
+                  <p class="panel-subtitle">Ein Ansprechpartner. Viele Möglichkeiten.</p>
+                </div>
+              </div>
+              <div class="timeline-list">
+                <div class="timeline-item">
+                  <div class="date-badge" style="min-width:44px;">
+                    <div class="date-day" style="font-size:0.9rem;">ORT</div>
+                  </div>
+                  <div>
+                    <div class="timeline-title">AKCEL CAPITAL – Zentrale</div>
+                    <div class="timeline-meta" id="infoAddressDisplay">Musterstraße 12 · 56564 Neuwied</div>
+                  </div>
+                </div>
+                <div class="timeline-item">
+                  <div class="date-badge" style="min-width:44px;">
+                    <div class="date-day" style="font-size:0.9rem;">TEL</div>
+                  </div>
+                  <div>
+                    <div class="timeline-title">Telefon &amp; Rückrufservice</div>
+                    <div class="timeline-meta" id="infoPhoneDisplay">+49 (0) 2631 / 000 000 · Mo. – Fr. 08:30 – 18:00 Uhr</div>
+                  </div>
+                </div>
+                <div class="timeline-item">
+                  <div class="date-badge" style="min-width:44px;">
+                    <div class="date-day" style="font-size:0.9rem;">MAIL</div>
+                  </div>
+                  <div>
+                    <div class="timeline-title">E-Mail &amp; Mandantenpostfach</div>
+                    <div class="timeline-meta" id="infoEmailDisplay">info@akcel-capital.de · www.akcel-capital.de</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ====================================================================
+             BEREICH 6: IMPRESSUM & RECHTLICHE HINWEISE
+             ==================================================================== -->
+        <section class="view-section" id="view-impressum">
+          <div class="panel-card">
+            <div class="panel-header">
+              <div>
+                <span style="font-size:0.74rem; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; color:var(--gold-deep);">RECHTLICHE ANGABEN &amp; TRANSPARENZ</span>
+                <h2 class="panel-title" style="font-size:1.85rem; margin-top:4px;">Impressum</h2>
+                <p class="panel-subtitle">Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG) sowie Informationspflichten nach GewO</p>
+              </div>
+              <button class="btn-outline" onclick="switchView('info', document.querySelector('[data-view=info]'))">Zu Info &amp; Kontakt</button>
+            </div>
+
+            <div class="legal-grid">
+              <div class="legal-block">
+                <h3>Anbieter &amp; Unternehmensangaben</h3>
+                <p id="impCompanyBlock">
+                  <strong>AKCEL CAPITAL</strong><br />
+                  Inhaber / Geschäftsführer: [Vor- und Nachname eintragen]<br />
+                  Rechtsform: [Einzelunternehmen / GmbH]<br />
+                  Straße &amp; Hausnummer: Musterstraße 12<br />
+                  PLZ &amp; Ort: 56564 Neuwied, Deutschland
+                </p>
+              </div>
+
+              <div class="legal-block">
+                <h3>Kontaktmöglichkeiten</h3>
+                <p id="impContactBlock">
+                  Telefon: +49 (0) 2631 / 000 000<br />
+                  E-Mail: info@akcel-capital.de<br />
+                  Internet: www.akcel-capital.de<br />
+                  Erreichbarkeit: Montag bis Freitag, 08:30 – 18:00 Uhr
+                </p>
+              </div>
+
+              <div class="legal-block">
+                <h3>Registereintrag &amp; Umsatzsteuer-ID</h3>
+                <p id="impRegisterBlock">
+                  Registergericht: Amtsgericht Montabaur<br />
+                  Registernummer: [HRB XXXXX – falls eingetragen]<br />
+                  Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG:<br />
+                  [DE XXXXXXXXX – falls vorhanden]
+                </p>
+              </div>
+
+              <div class="legal-block">
+                <h3>Gewerbeerlaubnis &amp; Aufsichtsbehörde</h3>
+                <p id="impLicenseBlock">
+                  Erlaubnis nach <strong>§ 34c Abs. 1 GewO</strong> (Immobilienmakler, Darlehensvermittler, Wohnimmobilienverwalter) sowie <strong>§ 34i Abs. 1 GewO</strong> (Immobiliardarlehensvermittler).<br />
+                  Zuständige Aufsichtsbehörde / Erlaubnisbehörde:<br />
+                  IHK Koblenz, Schloßstraße 2, 56068 Koblenz
+                </p>
+              </div>
+
+              <div class="legal-block">
+                <h3>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h3>
+                <p id="impResponsibleBlock">
+                  [Vor- und Nachname des Verantwortlichen]<br />
+                  Anschrift wie oben unter Anbieter &amp; Unternehmensangaben aufgeführt.
+                </p>
+              </div>
+
+              <div class="legal-block">
+                <h3>Streitbeilegung &amp; Datenschutzhinweis</h3>
+                <p>
+                  Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen. Alle im Rahmen dieses Kundenportals übermittelten Daten werden vertraulich gemäß DSGVO verarbeitet und ausschließlich zur Bearbeitung Ihrer Anfrage oder Verwaltungsmandate verwendet.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ====================================================================
+             BEREICH 7: GESCHÜTZTER ADMIN-BEREICH
+             ==================================================================== -->
+        <section class="view-section" id="view-admin">
+          <!-- 7A: Admin-Login -->
+          <div id="adminLoginContainer">
+            <div class="admin-login-wrapper">
+              <div class="admin-lock-badge">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                </svg>
+              </div>
+              <span style="font-size:0.72rem; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; color:var(--gold-deep);">AKCEL CAPITAL SYSTEMZUGANG</span>
+              <h2 class="font-serif-editorial" style="font-size:1.8rem; font-weight:700; margin:6px 0 8px;">Administrator-Anmeldung</h2>
+              <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:22px;">
+                Dieser Bereich ist ausschließlich für Administratoren von AKCEL CAPITAL bestimmt. Kunden besitzen hierfür keine Schreib- oder Änderungsrechte.
+              </p>
+
+              <form onsubmit="handleAdminLogin(event)" style="text-align:left;">
+                <div class="form-group">
+                  <label class="form-label" for="adminPasswordInput">Admin-Zugangscode / Passwort *</label>
+                  <input class="form-control" type="password" id="adminPasswordInput" placeholder="Passwort eingeben..." required />
+                </div>
+                <div id="adminLoginError" style="display:none; color:#9E2A2B; background:#FDF3F3; border:1px solid #E5A9A9; border-radius:10px; padding:9px 12px; font-size:0.81rem; margin-bottom:14px;">
+                  Falscher Zugangscode. Bitte versuchen Sie es erneut.
+                </div>
+                <button type="submit" class="btn-primary" style="width:100%; justify-content:center;">
+                  Admin-Bereich entsperren →
+                </button>
+              </form>
+
+              <div style="margin-top:18px; padding-top:14px; border-top:1px solid rgba(184, 138, 62, 0.2); font-size:0.78rem; color:var(--text-muted);">
+                Demo-Zugang zum Testen: <strong style="color:var(--gold-deep); letter-spacing:0.06em;">AKCEL2026</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- 7B: Entsperrtes Admin-Kontrollzentrum -->
+          <div id="adminDashboardContainer" style="display:none;">
+            <div class="admin-banner-bar">
+              <div>
+                <span style="font-size:0.72rem; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:var(--gold-deep);">ADMINISTRATOR-MODUS AKTIV</span>
+                <h2 class="font-serif-editorial" style="font-size:1.6rem; font-weight:700; margin-top:2px;">AKCEL CAPITAL – Zentrale Inhalts- &amp; Mandantenverwaltung</h2>
+                <p style="font-size:0.83rem; color:var(--text-charcoal);">Alle hier vorgenommenen Änderungen werden sofort in der Kundenansicht übernommen.</p>
+              </div>
+              <button class="btn-outline" onclick="handleAdminLogout()">Abmelden &amp; Zurück zur Kundenansicht</button>
+            </div>
+
+            <div class="admin-subtabs" id="adminSubtabs">
+              <button class="admin-subtab-btn active" onclick="switchAdminTab('adm-immobilien', this)">Immobilien verwalten</button>
+              <button class="admin-subtab-btn" onclick="switchAdminTab('adm-finanzierung', this)">Finanzierungen verwalten</button>
+              <button class="admin-subtab-btn" onclick="switchAdminTab('adm-verwaltung', this)">WEG-Aufgaben &amp; Dokumente</button>
+              <button class="admin-subtab-btn" onclick="switchAdminTab('adm-anfragen', this)">Kundenanfragen (<span id="adminInquiryCount">2</span>)</button>
+              <button class="admin-subtab-btn" onclick="switchAdminTab('adm-stammdaten', this)">Stammdaten &amp; Impressum</button>
+            </div>
+
+            <!-- Admin Tab 1: Immobilien -->
+            <div class="admin-panel-view active" id="adm-immobilien">
+              <div class="admin-two-col">
+                <div class="panel-card">
+                  <div class="panel-header">
+                    <div>
+                      <h3 class="panel-title">Neue Immobilie anlegen</h3>
+                      <p class="panel-subtitle">Wird sofort im Kundenportfolio veröffentlicht</p>
+                    </div>
+                  </div>
+                  <form onsubmit="adminAddProperty(event)">
+                    <div class="form-group">
+                      <label class="form-label">Objekttitel *</label>
+                      <input class="form-control" type="text" id="admPropTitle" placeholder="z. B. Penthouse Rheinblick" required />
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label">Kategorie *</label>
+                      <select class="form-control" id="admPropType">
+                        <option value="Kapitalanlage">Kapitalanlage</option>
+                        <option value="Wohnimmobilie">Wohnimmobilie</option>
+                        <option value="Gewerbeimmobilie">Gewerbeimmobilie</option>
+                      </select>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label">Standort &amp; Eckdaten *</label>
+                      <input class="form-control" type="text" id="admPropLocation" placeholder="z. B. 4 Zimmer · 142 m² · Neuwied" required />
+                    </div>
+                    <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+                      <div class="form-group">
+                        <label class="form-label">Objektwert / Kaufpreis (€) *</label>
+                        <input class="form-control" type="number" id="admPropPriceNum" placeholder="520000" min="10000" step="1000" required />
+                      </div>
+                      <div class="form-group">
+                        <label class="form-label">Monatsmiete (€, 0 bei Verkauf)</label>
+                        <input class="form-control" type="number" id="admPropRentNum" placeholder="2150" min="0" step="10" value="0" />
+                      </div>
+                    </div>
+                    <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+                      <div class="form-group">
+                        <label class="form-label">Status</label>
+                        <select class="form-control" id="admPropStatus">
+                          <option value="Vermietet">Vermietet</option>
+                          <option value="Im Verkauf">Im Verkauf</option>
+                          <option value="Eigennutzung">Eigennutzung</option>
+                        </select>
+                      </div>
+                      <div class="form-group">
+                        <label class="form-label">Rendite / Hinweis</label>
+                        <input class="form-control" type="text" id="admPropYield" placeholder="z. B. 4,96 %" value="4,95 %" />
+                      </div>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label">Objektbeschreibung</label>
+                      <textarea class="form-control" id="admPropDetails" rows="2" placeholder="Kurzbeschreibung für die Detailansicht..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary" style="width:100%; justify-content:center;">Immobilie veröffentlichen</button>
+                  </form>
+                </div>
+
+                <div class="panel-card">
+                  <div class="panel-header">
+                    <div>
+                      <h3 class="panel-title">Aktive Objekte im Portfolio</h3>
+                      <p class="panel-subtitle">Bestehende Immobilien prüfen oder entfernen</p>
+                    </div>
+                  </div>
+                  <div class="task-list" id="adminPropertyList"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Admin Tab 2: Finanzierungen -->
+            <div class="admin-panel-view" id="adm-finanzierung">
+              <div class="admin-two-col">
+                <div class="panel-card">
+                  <div class="panel-header">
+                    <div>
+                      <h3 class="panel-title">Neuen Finanzierungsvertrag anlegen</h3>
+                      <p class="panel-subtitle">Erscheint in der Vertragsübersicht</p>
+                    </div>
+                  </div>
+                  <form onsubmit="adminAddLoan(event)">
+                    <div class="form-group">
+                      <label class="form-label">Finanzierungsart *</label>
+                      <input class="form-control" type="text" id="admLoanType" placeholder="z. B. Baufinanzierung / Anschlussfinanzierung" required />
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label">Zugehöriges Objekt / Verwendungszweck *</label>
+                      <input class="form-control" type="text" id="admLoanObject" placeholder="z. B. Penthouse Rheinblick" required />
+                    </div>
+                    <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+                      <div class="form-group">
+                        <label class="form-label">Ursprungsbetrag (€) *</label>
+                        <input class="form-control" type="number" id="admLoanOrig" placeholder="400000" min="1000" required />
+                      </div>
+                      <div class="form-group">
+                        <label class="form-label">Aktuelle Restschuld (€) *</label>
+                        <input class="form-control" type="number" id="admLoanRest" placeholder="365000" min="0" required />
+                      </div>
+                    </div>
+                    <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+                      <div class="form-group">
+                        <label class="form-label">Sollzins (%) *</label>
+                        <input class="form-control" type="text" id="admLoanRate" placeholder="3,25 %" required />
+                      </div>
+                      <div class="form-group">
+                        <label class="form-label">Monatsrate (€) *</label>
+                        <input class="form-control" type="text" id="admLoanMonthly" placeholder="1.750,00 €" required />
+                      </div>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label">Zinsbindung bis *</label>
+                      <input class="form-control" type="text" id="admLoanUntil" placeholder="31.12.2034" required />
+                    </div>
+                    <button type="submit" class="btn-primary" style="width:100%; justify-content:center;">Finanzierung hinzufügen</button>
+                  </form>
+                </div>
+
+                <div class="panel-card">
+                  <div class="panel-header">
+                    <div>
+                      <h3 class="panel-title">Hinterlegte Finanzierungsverträge</h3>
+                      <p class="panel-subtitle">Verträge verwalten oder entfernen</p>
+                    </div>
+                  </div>
+                  <div class="task-list" id="adminLoanList"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Admin Tab 3: Verwaltung & Dokumente -->
+            <div class="admin-panel-view" id="adm-verwaltung">
+              <div class="admin-two-col">
+                <div class="panel-card">
+                  <div class="panel-header">
+                    <div>
+                      <h3 class="panel-title">WEG- &amp; Mietverwaltungs-Aufgaben</h3>
+                      <p class="panel-subtitle">Aufgaben anlegen, abhaken oder löschen</p>
+                    </div>
+                    <button class="btn-primary" style="padding:8px 14px; font-size:0.8rem;" onclick="openTaskModal()">+ Neue Aufgabe</button>
+                  </div>
+                  <div class="task-list" id="adminTaskList"></div>
+                </div>
+
+                <div class="panel-card">
+                  <div class="panel-header">
+                    <div>
+                      <h3 class="panel-title">Dokumenten-Center verwalten</h3>
+                      <p class="panel-subtitle">Neue Abrechnungen oder Protokolle für Kunden einstellen</p>
+                    </div>
+                  </div>
+                  <form onsubmit="adminAddDocument(event)" style="margin-bottom:18px; padding-bottom:18px; border-bottom:1px solid rgba(184,138,62,0.2);">
+                    <div class="form-group">
+                      <label class="form-label">Dokumenttitel *</label>
+                      <input class="form-control" type="text" id="admDocTitle" placeholder="z. B. Wirtschaftsplan 2027 – Objekt Nord" required />
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label">Untertitel / Kategorie *</label>
+                      <input class="form-control" type="text" id="admDocMeta" placeholder="z. B. Kaufmännische Verwaltung · Geprüft" required />
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label">Vorschautext für Kunden *</label>
+                      <textarea class="form-control" id="admDocSummary" rows="2" placeholder="Zusammenfassung der wichtigsten Zahlen..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary" style="width:100%; justify-content:center;">Dokument für Kunden freigeben</button>
+                  </form>
+                  <div class="doc-list" id="adminDocList"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Admin Tab 4: Kundenanfragen -->
+            <div class="admin-panel-view" id="adm-anfragen">
+              <div class="panel-card">
+                <div class="panel-header">
+                  <div>
+                    <h3 class="panel-title">Eingegangene Kundenanfragen &amp; Rückrufwünsche</h3>
+                    <p class="panel-subtitle">Alle über das Kundenportal gesendeten Anfragen im Überblick</p>
+                  </div>
+                </div>
+                <div class="task-list" id="adminInquiriesList"></div>
+              </div>
+            </div>
+
+            <!-- Admin Tab 5: Stammdaten & Impressum -->
+            <div class="admin-panel-view" id="adm-stammdaten">
+              <div class="panel-card">
+                <div class="panel-header">
+                  <div>
+                    <h3 class="panel-title">Unternehmensdaten &amp; Impressum bearbeiten</h3>
+                    <p class="panel-subtitle">Änderungen aktualisieren sofort „05 | Info &amp; Kontakt“ sowie „06 | Impressum“</p>
+                  </div>
+                </div>
+                <form onsubmit="adminSaveCompanySettings(event)">
+                  <div class="legal-grid">
+                    <div class="form-group">
+                      <label class="form-label">Inhaber / Geschäftsführer</label>
+                      <input class="form-control" type="text" id="cfgOwner" value="[Vor- und Nachname eintragen]" required />
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label">Rechtsform</label>
+                      <input class="form-control" type="text" id="cfgLegalForm" value="[Einzelunternehmen / GmbH]" required />
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label">Straße &amp; Hausnummer</label>
+                      <input class="form-control" type="text" id="cfgStreet" value="Musterstraße 12" required />
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label">PLZ &amp; Ort</label>
+                      <input class="form-control" type="text" id="cfgCity" value="56564 Neuwied, Deutschland" required />
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label">Telefonnummer</label>
+                      <input class="form-control" type="text" id="cfgPhone" value="+49 (0) 2631 / 000 000" required />
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label">E-Mail-Adresse</label>
+                      <input class="form-control" type="email" id="cfgEmail" value="info@akcel-capital.de" required />
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label">Registergericht &amp; HRB</label>
+                      <input class="form-control" type="text" id="cfgRegister" value="Amtsgericht Montabaur · [HRB XXXXX]" required />
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label">USt-IdNr. (§ 27a UStG)</label>
+                      <input class="form-control" type="text" id="cfgVat" value="[DE XXXXXXXXX]" required />
+                    </div>
+                    <div class="form-group" style="grid-column: 1 / -1;">
+                      <label class="form-label">Aufsichtsbehörde (§ 34c / § 34i GewO)</label>
+                      <input class="form-control" type="text" id="cfgAuthority" value="IHK Koblenz, Schloßstraße 2, 56068 Koblenz" required />
+                    </div>
+                  </div>
+                  <button type="submit" class="btn-primary" style="margin-top:10px;">Stammdaten &amp; Impressum speichern</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </main>
+
+      <!-- FOOTER -->
+      <footer class="dashboard-footer">
+        <div>
+          &copy; 2026 <strong style="color:var(--text-espresso);">AKCEL CAPITAL</strong> &bull; Immobilien &bull; Finanzierung &bull; Verwaltung
+        </div>
+        <div class="footer-links">
+          <button type="button" class="footer-link-btn" onclick="switchView('uebersicht', document.querySelector('[data-view=uebersicht]'))">Übersicht</button>
+          <span>&bull;</span>
+          <button type="button" class="footer-link-btn" onclick="switchView('info', document.querySelector('[data-view=info]'))">Info &amp; Kontakt</button>
+          <span>&bull;</span>
+          <button type="button" class="footer-link-btn" onclick="switchView('impressum', document.querySelector('[data-view=impressum]'))">Impressum &amp; Rechtliches</button>
+          <span>&bull;</span>
+          <button type="button" class="footer-link-btn" onclick="switchView('admin', document.querySelector('[data-view=admin]'))">Admin-Zugang</button>
+        </div>
+      </footer>
     </div>
   </div>
 
+  <!-- ========================================================================
+       UNIVERSELLES MODAL-FENSTER & TOAST-MELDUNG
+       ======================================================================== -->
+  <div class="modal-backdrop" id="universalModal" onclick="if(event.target === this) hideModal()">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 class="modal-title" id="uModalTitle">Hinweis</h3>
+        <button type="button" class="modal-close" onclick="hideModal()" aria-label="Schließen">&times;</button>
+      </div>
+      <div id="uModalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast-box" id="toastBox" role="status" aria-live="polite">
+    <span id="toastMessage">Gespeichert</span>
+  </div>
+
+  <!-- ========================================================================
+       JAVASCRIPT-LOGIK
+       ======================================================================== -->
   <script>
-    const defaultClients = [
-      { id: 1, name: "Lukas Weber", email: "l.weber@example.de", capital: 45000, status: "Aktiv" },
-      { id: 2, name: "Kaya Holding GmbH", email: "kontakt@kaya-holding.de", capital: 120000, status: "Aktiv" },
-      { id: 3, name: "Elena Richter", email: "elena.richter@example.de", capital: 18500, status: "Ausstehend" }
+    /* 0. ROLLEN- & ZUGRIFFSSTEUERUNG (KUNDENANSICHT SCHREIBGESCHÜTZT VS. ADMIN) */
+    let isAdminAuthenticated = false;
+    const ADMIN_SECRET = "AKCEL2026";
+
+    function handleAdminLogin(event) {
+      event.preventDefault();
+      const input = document.getElementById("adminPasswordInput");
+      const errBox = document.getElementById("adminLoginError");
+      if (input && input.value.trim() === ADMIN_SECRET) {
+        isAdminAuthenticated = true;
+        input.value = "";
+        if (errBox) errBox.style.display = "none";
+        syncRoleUI();
+        showToast("Willkommen im geschützten AKCEL CAPITAL Admin-Bereich.");
+      } else if (errBox) {
+        errBox.style.display = "block";
+      }
+    }
+
+    function handleAdminLogout() {
+      isAdminAuthenticated = false;
+      syncRoleUI();
+      switchView("uebersicht", document.querySelector("[data-view=uebersicht]"));
+      showToast("Sie wurden abgemeldet. Die Kundenansicht ist wieder schreibgeschützt.");
+    }
+
+    function syncRoleUI() {
+      const adminBadge = document.getElementById("adminStatusBadge");
+      const rolePill = document.getElementById("roleStatusPill");
+      const roleText = document.getElementById("roleStatusText");
+      const topbarTaskBtn = document.getElementById("topbarNewTaskBtn");
+      const propReadonly = document.getElementById("propReadonlyNotice");
+      const finReadonly = document.getElementById("financeReadonlyNotice");
+      const mgmtReadonly = document.getElementById("mgmtReadonlyBadge");
+      const mgmtAddBtn = document.getElementById("mgmtAddTaskBtn");
+      const loginContainer = document.getElementById("adminLoginContainer");
+      const dashContainer = document.getElementById("adminDashboardContainer");
+
+      if (isAdminAuthenticated) {
+        if (adminBadge) { adminBadge.textContent = "Aktiv"; adminBadge.classList.add("unlocked"); }
+        if (rolePill) rolePill.classList.add("admin-active");
+        if (roleText) roleText.textContent = "Administrator-Modus · Vollzugriff";
+        if (topbarTaskBtn) topbarTaskBtn.style.display = "inline-flex";
+        if (propReadonly) propReadonly.style.display = "none";
+        if (finReadonly) finReadonly.style.display = "none";
+        if (mgmtReadonly) mgmtReadonly.style.display = "none";
+        if (mgmtAddBtn) mgmtAddBtn.style.display = "inline-flex";
+        if (loginContainer) loginContainer.style.display = "none";
+        if (dashContainer) dashContainer.style.display = "block";
+      } else {
+        if (adminBadge) { adminBadge.textContent = "Gesperrt"; adminBadge.classList.remove("unlocked"); }
+        if (rolePill) rolePill.classList.remove("admin-active");
+        if (roleText) roleText.textContent = "Kundenansicht · Schreibgeschützt";
+        if (topbarTaskBtn) topbarTaskBtn.style.display = "none";
+        if (propReadonly) propReadonly.style.display = "inline-flex";
+        if (finReadonly) finReadonly.style.display = "inline-flex";
+        if (mgmtReadonly) mgmtReadonly.style.display = "inline-flex";
+        if (mgmtAddBtn) mgmtAddBtn.style.display = "none";
+        if (loginContainer) loginContainer.style.display = "block";
+        if (dashContainer) dashContainer.style.display = "none";
+      }
+
+      renderProperties();
+      renderLoans();
+      renderTasks();
+      renderDocuments();
+      renderAdminInquiries();
+      updateOverviewKPIs();
+    }
+
+    /* 1. DATEN FÜR OBJEKTPORTFOLIO */
+    const propertiesData = [
+      {
+        id: 1,
+        title: "Mehrfamilienhaus Südvorstadt",
+        location: "6 Parteien · 540 m² Wohnfläche · Baujahr 2016",
+        type: "Kapitalanlage",
+        status: "Vermietet",
+        statusClass: "status-vermietet",
+        priceNum: 940000,
+        rentNum: 4120,
+        price: "940.000 €",
+        rent: "4.120 € / Mon.",
+        yield: "5,26 %",
+        management: "Miet- & WEG-Verwaltung durch AKCEL",
+        details: "Voll vermietetes Mehrfamilienhaus mit 6 modernen Wohneinheiten, Tiefgarage und Luft-Wärmepumpe. Langfristige Mietverträge mit Indexanpassung."
+      },
+      {
+        id: 2,
+        title: "Eigentumswohnung Residenz am Park",
+        location: "3,5 Zimmer · 118 m² · Balkon & Aufzug",
+        type: "Kapitalanlage",
+        status: "Vermietet",
+        statusClass: "status-vermietet",
+        priceNum: 425000,
+        rentNum: 1780,
+        price: "425.000 €",
+        rent: "1.780 € / Mon.",
+        yield: "5,02 %",
+        management: "WEG-Verwaltung durch AKCEL",
+        details: "Hochwertige Eigentumswohnung in ruhiger Parklage mit Echtholzparkett, Fußbodenheizung und barrierefreiem Zugang."
+      },
+      {
+        id: 3,
+        title: "Büro- & Praxisfläche Zentrum",
+        location: "210 m² Gewerbefläche · 4 Stellplätze",
+        type: "Gewerbeimmobilie",
+        status: "Vermietet",
+        statusClass: "status-vermietet",
+        priceNum: 480000,
+        rentNum: 1780,
+        price: "480.000 €",
+        rent: "1.780 € / Mon.",
+        yield: "4,45 %",
+        management: "Kaufmännische Betreuung",
+        details: "Repräsentative Gewerbeeinheit in zentraler Innenstadtlage mit langfristigem Gewerbemietvertrag (Laufzeit bis 2031)."
+      },
+      {
+        id: 4,
+        title: "Stadtvilla Rheinufer (Vermarktungsauftrag)",
+        location: "6 Zimmer · 245 m² · 680 m² Grundstück",
+        type: "Wohnimmobilie",
+        status: "Im Verkauf",
+        statusClass: "status-verkauf",
+        priceNum: 795000,
+        rentNum: 0,
+        price: "795.000 €",
+        rent: "Kaufobjekt",
+        yield: "Marktwert geprüft",
+        management: "Exklusivvermarktung AKCEL",
+        details: "Freistehende Stadtvilla in begehrter Rheinlage. Aktuell in der aktiven Vermarktung mit vorgemerkten Kaufinteressenten."
+      }
     ];
 
-    let clients = JSON.parse(localStorage.getItem("akcel_clients")) || defaultClients;
+    let currentPropertyFilter = "alle";
 
-    function saveAndRender() {
-      localStorage.setItem("akcel_clients", JSON.stringify(clients));
-      renderTable();
-      updateStats();
+    function filterProperties(type, btn) {
+      currentPropertyFilter = type;
+      document.querySelectorAll("#propertyFilterPills .filter-pill").forEach(b => b.classList.remove("active"));
+      if (btn) btn.classList.add("active");
+      renderProperties();
     }
 
-    function updateStats() {
-      const totalCapital = clients.reduce((sum, c) => sum + Number(c.capital), 0);
-      const pendingCount = clients.filter(c => c.status === "Ausstehend").length;
+    function renderProperties() {
+      const grid = document.getElementById("portfolioGrid");
+      if (!grid) return;
+      const query = (document.getElementById("propertySearch")?.value || "").toLowerCase().trim();
 
-      document.getElementById("stat-clients").textContent = clients.length;
-      document.getElementById("stat-capital").textContent = totalCapital.toLocaleString("de-DE") + " €";
-      document.getElementById("stat-pending").textContent = pendingCount;
+      const badge = document.getElementById("propertyCountBadge");
+      if (badge) badge.textContent = propertiesData.length;
+      const allBtn = document.getElementById("allPropsFilterBtn");
+      if (allBtn) allBtn.textContent = `Alle Objekte (${propertiesData.length})`;
+
+      const filtered = propertiesData.filter(item => {
+        const matchesType = currentPropertyFilter === "alle" || item.type === currentPropertyFilter;
+        const matchesQuery = !query ||
+          item.title.toLowerCase().includes(query) ||
+          item.location.toLowerCase().includes(query) ||
+          item.type.toLowerCase().includes(query);
+        return matchesType && matchesQuery;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `<div class="panel-card" style="grid-column: 1 / -1; text-align:center; padding:40px;">
+          <p style="font-weight:600; color:var(--text-espresso);">Keine passenden Immobilien gefunden.</p>
+          <p style="font-size:0.85rem; color:var(--text-muted); margin-top:4px;">Bitte passen Sie Ihre Filterauswahl oder den Suchbegriff an.</p>
+        </div>`;
+      } else {
+        grid.innerHTML = filtered.map(prop => `
+          <article class="property-card">
+            <div>
+              <div class="property-banner">
+                <div class="property-tags">
+                  <span class="tag-type">${prop.type}</span>
+                  <span class="tag-status ${prop.statusClass}">${prop.status}</span>
+                </div>
+                <div style="font-size:0.78rem; font-weight:600; color:var(--gold-deep); z-index:1;">${prop.management}</div>
+                <svg class="property-banner-pattern" width="76" height="76" viewBox="0 0 240 240">
+                  <use href="#akcel-monogram" />
+                </svg>
+              </div>
+              <div class="property-body">
+                <h3 class="property-title">${prop.title}</h3>
+                <p class="property-location">${prop.location}</p>
+                <div class="property-metrics">
+                  <div class="metric-item">
+                    <span class="metric-lbl">Objektwert</span>
+                    <span class="metric-val">${prop.price}</span>
+                  </div>
+                  <div class="metric-item">
+                    <span class="metric-lbl">Ertrag</span>
+                    <span class="metric-val">${prop.rent}</span>
+                  </div>
+                  <div class="metric-item">
+                    <span class="metric-lbl">Rendite / Status</span>
+                    <span class="metric-val" style="color:var(--gold-deep);">${prop.yield}</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div style="padding: 0 20px 20px; display:flex; gap:10px;">
+              <button class="btn-outline" style="flex:1; justify-content:center;" onclick="openPropertyDetail(${prop.id})">Objektdetails</button>
+              <button class="btn-primary" style="flex:1; justify-content:center;" onclick="openRequestModal('Anfrage zu: ${prop.title}')">Anfragen</button>
+            </div>
+          </article>
+        `).join("");
+      }
+
+      const adminPropList = document.getElementById("adminPropertyList");
+      if (adminPropList) {
+        adminPropList.innerHTML = propertiesData.map(prop => `
+          <div class="task-item">
+            <div>
+              <div class="task-name">${prop.title} <span style="font-size:0.75rem; color:var(--gold-deep);">(${prop.type})</span></div>
+              <div class="task-sub">${prop.location} · Wert: ${prop.price} · ${prop.status}</div>
+            </div>
+            <button class="btn-danger-sm" onclick="adminDeleteProperty(${prop.id})">Entfernen</button>
+          </div>
+        `).join("");
+      }
     }
 
-    function renderTable() {
-      const query = document.getElementById("searchInput").value.toLowerCase();
-      const tbody = document.getElementById("clientTableBody");
-      tbody.innerHTML = "";
+    function adminAddProperty(event) {
+      event.preventDefault();
+      if (!isAdminAuthenticated) return;
 
-      clients
-        .filter(c => c.name.toLowerCase().includes(query) || c.email.toLowerCase().includes(query))
-        .forEach(client => {
-          const badgeClass = client.status === "Aktiv" ? "badge-active" : "badge-pending";
-          const tr = document.createElement("tr");
-          tr.innerHTML = `
-            <td><strong>${client.name}</strong></td>
-            <td>${client.email}</td>
-            <td>${Number(client.capital).toLocaleString("de-DE")} €</td>
-            <td><span class="badge ${badgeClass}">${client.status}</span></td>
-            <td><button class="btn-delete" onclick="deleteClient(${client.id})">Entfernen</button></td>
-          `;
-          tbody.appendChild(tr);
-        });
+      const title = document.getElementById("admPropTitle").value.trim();
+      const type = document.getElementById("admPropType").value;
+      const location = document.getElementById("admPropLocation").value.trim();
+      const priceNum = parseFloat(document.getElementById("admPropPriceNum").value) || 0;
+      const rentNum = parseFloat(document.getElementById("admPropRentNum").value) || 0;
+      const status = document.getElementById("admPropStatus").value;
+      const yieldTxt = document.getElementById("admPropYield").value.trim() || "Geprüft";
+      const details = document.getElementById("admPropDetails").value.trim() || "Gepflegtes Objekt im AKCEL CAPITAL Portfolio.";
+
+      const statusClass = status === "Vermietet" ? "status-vermietet" : (status === "Im Verkauf" ? "status-verkauf" : "status-eigennutzung");
+
+      propertiesData.unshift({
+        id: Date.now(),
+        title,
+        location,
+        type,
+        status,
+        statusClass,
+        priceNum,
+        rentNum,
+        price: priceNum.toLocaleString("de-DE") + " €",
+        rent: rentNum > 0 ? rentNum.toLocaleString("de-DE") + " € / Mon." : "Kaufobjekt",
+        yield: yieldTxt,
+        management: "Betreuung durch AKCEL CAPITAL",
+        details
+      });
+
+      event.target.reset();
+      renderProperties();
+      updateOverviewKPIs();
+      showToast("Neue Immobilie wurde im Kundenportal veröffentlicht.");
     }
 
-    function openModal() {
-      document.getElementById("modalBackdrop").classList.add("open");
+    function adminDeleteProperty(id) {
+      if (!isAdminAuthenticated) return;
+      const idx = propertiesData.findIndex(p => p.id === id);
+      if (idx > -1) {
+        propertiesData.splice(idx, 1);
+        renderProperties();
+        updateOverviewKPIs();
+        showToast("Immobilie wurde aus dem Portfolio entfernt.");
+      }
     }
 
-    function closeModal() {
-      document.getElementById("modalBackdrop").classList.remove("open");
+    /* 2. NAVIGATION ZWISCHEN DEN 7 DASHBOARD-BEREICHEN */
+    const viewTitles = {
+      uebersicht: {
+        title: "Gesamtübersicht & Vermögensstatus",
+        subtitle: "Immobilien · Finanzierung · Verwaltung — Alles aus einer Hand"
+      },
+      immobilien: {
+        title: "01 | Immobilien & Objektportfolio",
+        subtitle: "Kauf, Verkauf, Kapitalanlagen, Vermietung und Marktpreiseinschätzung"
+      },
+      finanzierung: {
+        title: "02 & 03 | Immobilien- & Privatfinanzierung",
+        subtitle: "Interaktiver Finanzierungsrechner, Konditionsvergleich & laufende Darlehen"
+      },
+      verwaltung: {
+        title: "04 | Haus- & WEG-Verwaltung",
+        subtitle: "Kaufmännische, organisatorische und technische Verwaltung Ihrer Immobilien"
+      },
+      info: {
+        title: "05 | Über AKCEL CAPITAL & Kontakt",
+        subtitle: "Immobilien. Finanzierung. Verwaltung. Alles aus einer Hand."
+      },
+      impressum: {
+        title: "06 | Impressum & Rechtliche Angaben",
+        subtitle: "Pflichtangaben gemäß § 5 DDG und Gewerbeordnung"
+      },
+      admin: {
+        title: "07 | Geschützter Admin-Bereich",
+        subtitle: "Exklusive Inhalts-, Objekt-, Finanzierungs- und Mandantensteuerung"
+      }
+    };
+
+    function switchView(viewId, navBtn) {
+      document.querySelectorAll(".view-section").forEach(sec => sec.classList.remove("active"));
+      const target = document.getElementById("view-" + viewId);
+      if (target) target.classList.add("active");
+
+      document.querySelectorAll(".nav-item").forEach(btn => btn.classList.remove("active"));
+      if (navBtn) navBtn.classList.add("active");
+
+      const meta = viewTitles[viewId];
+      if (meta) {
+        const titleEl = document.getElementById("topbarTitle");
+        const subEl = document.getElementById("topbarSubtitle");
+        if (titleEl) titleEl.textContent = meta.title;
+        if (subEl) subEl.textContent = meta.subtitle;
+      }
+
+      toggleMobileSidebar(false);
     }
 
-    function addClient() {
-      const name = document.getElementById("clientName").value.trim();
-      const email = document.getElementById("clientEmail").value.trim();
-      const capital = Number(document.getElementById("clientCapital").value) || 0;
-      const status = document.getElementById("clientStatus").value;
-
-      if (!name || !email) return alert("Bitte Name und E-Mail eingeben.");
-
-      clients.push({ id: Date.now(), name, email, capital, status });
-      document.getElementById("clientName").value = "";
-      document.getElementById("clientEmail").value = "";
-      document.getElementById("clientCapital").value = "";
-      closeModal();
-      saveAndRender();
+    function toggleMobileSidebar(forceState) {
+      const sidebar = document.getElementById("sidebar");
+      const backdrop = document.getElementById("sidebarBackdrop");
+      if (!sidebar) return;
+      const shouldOpen = typeof forceState === "boolean" ? forceState : !sidebar.classList.contains("open");
+      sidebar.classList.toggle("open", shouldOpen);
+      if (backdrop) backdrop.classList.toggle("open", shouldOpen);
     }
 
-    function deleteClient(id) {
-      clients = clients.filter(c => c.id !== id);
-      saveAndRender();
+    /* 3. INTERAKTIVES SVG-VERLAUFSDIAGRAMM FÜR DIE GESAMTÜBERSICHT */
+    const chartDatasets = {
+      vermoegen: {
+        labels: ["Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez"],
+        values: [2.35, 2.38, 2.41, 2.44, 2.47, 2.50, 2.52, 2.55, 2.58, 2.60, 2.62, 2.64],
+        formatted: [
+          "2,35 Mio. €", "2,38 Mio. €", "2,41 Mio. €", "2,44 Mio. €",
+          "2,47 Mio. €", "2,50 Mio. €", "2,52 Mio. €", "2,55 Mio. €",
+          "2,58 Mio. €", "2,60 Mio. €", "2,62 Mio. €", "2,64 Mio. €"
+        ]
+      },
+      miete: {
+        labels: ["Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez"],
+        values: [6950, 6950, 7120, 7120, 7350, 7350, 7480, 7480, 7560, 7680, 7680, 7680],
+        formatted: [
+          "6.950 €", "6.950 €", "7.120 €", "7.120 €",
+          "7.350 €", "7.350 €", "7.480 €", "7.480 €",
+          "7.560 €", "7.680 €", "7.680 €", "7.680 €"
+        ]
+      },
+      tilgung: {
+        labels: ["Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez"],
+        values: [968, 963, 958, 953, 948, 943, 938, 933, 928, 922, 917, 912.4],
+        formatted: [
+          "968.000 €", "963.000 €", "958.000 €", "953.000 €",
+          "948.000 €", "943.000 €", "938.000 €", "933.000 €",
+          "928.000 €", "922.000 €", "917.000 €", "912.400 €"
+        ]
+      }
+    };
+
+    function switchChartMetric(metricKey, btn) {
+      document.querySelectorAll("#chartMetricTabs .filter-pill").forEach(b => b.classList.remove("active"));
+      if (btn) btn.classList.add("active");
+      renderSvgChart(chartDatasets[metricKey] || chartDatasets.vermoegen);
     }
 
-    document.getElementById("searchInput").addEventListener("input", renderTable);
-    saveAndRender();
+    function renderSvgChart(dataset) {
+      const svg = document.getElementById("portfolioChartSvg");
+      if (!svg || !dataset) return;
+
+      const width = 680;
+      const height = 240;
+      const padLeft = 48;
+      const padRight = 24;
+      const padTop = 26;
+      const padBottom = 34;
+
+      const plotW = width - padLeft - padRight;
+      const plotH = height - padTop - padBottom;
+
+      const minVal = Math.min(...dataset.values);
+      const maxVal = Math.max(...dataset.values);
+      const span = maxVal - minVal || 1;
+      const yMin = minVal - span * 0.2;
+      const yMax = maxVal + span * 0.15;
+
+      const points = dataset.values.map((val, i) => {
+        const x = padLeft + (i / (dataset.values.length - 1)) * plotW;
+        const y = padTop + plotH - ((val - yMin) / (yMax - yMin)) * plotH;
+        return { x, y, label: dataset.labels[i], text: dataset.formatted[i] };
+      });
+
+      const linePath = points.map((p, idx) => `${idx === 0 ? "M" : "L"} ${p.x.toFixed(1)} ${p.y.toFixed(1)}`).join(" ");
+      const areaPath = `${linePath} L ${points[points.length - 1].x.toFixed(1)} ${(padTop + plotH).toFixed(1)} L ${points[0].x.toFixed(1)} ${(padTop + plotH).toFixed(1)} Z`;
+
+      const gridLines = [0, 0.5, 1].map(ratio => {
+        const y = padTop + ratio * plotH;
+        return `<line x1="${padLeft}" y1="${y.toFixed(1)}" x2="${width - padRight}" y2="${y.toFixed(1)}" stroke="rgba(184,138,62,0.18)" stroke-dasharray="4 4" />`;
+      }).join("");
+
+      const xLabels = points.map(p => `
+        <text x="${p.x.toFixed(1)}" y="${height - 10}" text-anchor="middle" fill="#6E665D" font-size="11" font-family="Plus Jakarta Sans, sans-serif">${p.label}</text>
+      `).join("");
+
+      const dots = points.map((p, i) => {
+        const isLast = i === points.length - 1;
+        return `
+          <g>
+            <circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${isLast ? 5.5 : 3.8}" fill="${isLast ? "#B88A3E" : "#FFFFFF"}" stroke="#B88A3E" stroke-width="2.2">
+              <title>${p.label}: ${p.text}</title>
+            </circle>
+            ${isLast ? `<text x="${(p.x - 6).toFixed(1)}" y="${(p.y - 11).toFixed(1)}" text-anchor="end" fill="#8A611F" font-size="11.5" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">${p.text}</text>` : ""}
+          </g>
+        `;
+      }).join("");
+
+      svg.innerHTML = `
+        <defs>
+          <linearGradient id="akcelAreaGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#B88A3E" stop-opacity="0.28" />
+            <stop offset="100%" stop-color="#B88A3E" stop-opacity="0.01" />
+          </linearGradient>
+        </defs>
+        ${gridLines}
+        <path d="${areaPath}" fill="url(#akcelAreaGrad)" />
+        <path d="${linePath}" fill="none" stroke="#B88A3E" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+        ${xLabels}
+        ${dots}
+      `;
+    }
+
+    /* 4. INTERAKTIVER FINANZIERUNGSRECHNER */
+    let calcMode = "bau";
+
+    function setCalcMode(mode, btn) {
+      calcMode = mode;
+      document.querySelectorAll("#calcModeGroup .filter-pill").forEach(b => b.classList.remove("active"));
+      if (btn) btn.classList.add("active");
+
+      const amountSlider = document.getElementById("loanAmountRange");
+      const rateSlider = document.getElementById("interestRateRange");
+      const amortSlider = document.getElementById("amortizationRange");
+      const amortTitle = document.getElementById("amortizationTitle");
+
+      if (mode === "privat") {
+        if (amountSlider) {
+          amountSlider.min = 5000;
+          amountSlider.max = 120000;
+          amountSlider.step = 1000;
+          amountSlider.value = 35000;
+        }
+        if (rateSlider) rateSlider.value = 4.4;
+        if (amortTitle) amortTitle.textContent = "Laufzeit (Jahre)";
+        if (amortSlider) {
+          amortSlider.min = 1;
+          amortSlider.max = 10;
+          amortSlider.step = 0.5;
+          amortSlider.value = 5;
+        }
+      } else {
+        if (amountSlider) {
+          amountSlider.min = 50000;
+          amountSlider.max = 1500000;
+          amountSlider.step = 5000;
+          amountSlider.value = 380000;
+        }
+        if (rateSlider) rateSlider.value = 3.4;
+        if (amortTitle) amortTitle.textContent = "Anfängliche Tilgung (%)";
+        if (amortSlider) {
+          amortSlider.min = 1.0;
+          amortSlider.max = 8.0;
+          amortSlider.step = 0.25;
+          amortSlider.value = 2.0;
+        }
+      }
+      recalculateFinance();
+    }
+
+    function recalculateFinance() {
+      const amountSlider = document.getElementById("loanAmountRange");
+      const rateSlider = document.getElementById("interestRateRange");
+      const amortSlider = document.getElementById("amortizationRange");
+      if (!amountSlider || !rateSlider || !amortSlider) return;
+
+      const principal = parseFloat(amountSlider.value) || 0;
+      const annualRate = parseFloat(rateSlider.value) || 0;
+      const thirdParam = parseFloat(amortSlider.value) || 1;
+
+      const amountLbl = document.getElementById("loanAmountLabel");
+      const rateLbl = document.getElementById("interestRateLabel");
+      const amortLbl = document.getElementById("amortizationLabel");
+
+      if (amountLbl) amountLbl.textContent = principal.toLocaleString("de-DE") + " €";
+      if (rateLbl) rateLbl.textContent = annualRate.toFixed(2).replace(".", ",") + " %";
+
+      let monthlyPayment = 0;
+      let monthlyInterest = principal * (annualRate / 100 / 12);
+      let totalInterest = 0;
+      let durationText = "";
+
+      if (calcMode === "privat") {
+        const years = thirdParam;
+        const months = Math.max(12, Math.round(years * 12));
+        const r = annualRate / 100 / 12;
+        if (amortLbl) amortLbl.textContent = years.toString().replace(".", ",") + " Jahre";
+
+        if (r > 0) {
+          monthlyPayment = (principal * r) / (1 - Math.pow(1 + r, -months));
+        } else {
+          monthlyPayment = principal / months;
+        }
+        totalInterest = Math.max(0, monthlyPayment * months - principal);
+        durationText = `${years.toString().replace(".", ",")} Jahre (${months} Mon.)`;
+      } else {
+        const amortRate = thirdParam;
+        if (amortLbl) amortLbl.textContent = amortRate.toFixed(2).replace(".", ",") + " %";
+
+        monthlyPayment = (principal * ((annualRate + amortRate) / 100)) / 12;
+        const r = annualRate / 100 / 12;
+        if (monthlyPayment > monthlyInterest && r > 0) {
+          const totalMonths = Math.log(monthlyPayment / (monthlyPayment - principal * r)) / Math.log(1 + r);
+          const yrs = Math.round(totalMonths / 12);
+          totalInterest = Math.max(0, monthlyPayment * totalMonths - principal);
+          durationText = `ca. ${yrs} Jahre`;
+        } else {
+          durationText = "Individuell";
+          totalInterest = principal * (annualRate / 100) * 10;
+        }
+      }
+
+      const interestShare = monthlyPayment > 0 ? Math.min(100, Math.max(0, (monthlyInterest / monthlyPayment) * 100)) : 50;
+      const principalShare = 100 - interestShare;
+
+      const rateEl = document.getElementById("calcMonthlyRate");
+      const durEl = document.getElementById("calcDurationText");
+      const totIntEl = document.getElementById("calcTotalInterest");
+      const intBar = document.getElementById("interestShareBar");
+      const prinBar = document.getElementById("principalShareBar");
+      const intShareLbl = document.getElementById("interestShareLabel");
+      const prinShareLbl = document.getElementById("principalShareLabel");
+
+      if (rateEl) rateEl.textContent = monthlyPayment.toLocaleString("de-DE", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " €";
+      if (durEl) durEl.textContent = durationText;
+      if (totIntEl) totIntEl.textContent = Math.round(totalInterest).toLocaleString("de-DE") + " €";
+      if (intBar) intBar.style.width = interestShare.toFixed(1) + "%";
+      if (prinBar) prinBar.style.width = principalShare.toFixed(1) + "%";
+      if (intShareLbl) intShareLbl.textContent = `Zinsanteil: ${Math.round(interestShare)} %`;
+      if (prinShareLbl) prinShareLbl.textContent = `Tilgungsanteil: ${Math.round(principalShare)} %`;
+    }
+
+    function sendCalcToRequest() {
+      const sum = document.getElementById("loanAmountLabel")?.textContent || "";
+      const rate = document.getElementById("calcMonthlyRate")?.textContent || "";
+      const label = calcMode === "bau" ? "Immobilienfinanzierung" : "Privatfinanzierung";
+      openRequestModal(`${label} (${sum}, Wunschrate ca. ${rate})`);
+    }
+
+    /* 4B. FINANZIERUNGSVERTRÄGE */
+    const loansData = [
+      {
+        id: 1,
+        type: "Baufinanzierung",
+        object: "Mehrfamilienhaus Südvorstadt",
+        origNum: 680000,
+        restNum: 542800,
+        rate: "2,65 %",
+        monthly: "2.635,00 €",
+        until: "31.08.2028",
+        status: "Planmäßig",
+        statusClass: "status-vermietet"
+      },
+      {
+        id: 2,
+        type: "Kapitalanlage-Darlehen",
+        object: "ETW Residenz am Park",
+        origNum: 390000,
+        restNum: 331200,
+        rate: "2,95 %",
+        monthly: "1.608,75 €",
+        until: "30.11.2030",
+        status: "Planmäßig",
+        statusClass: "status-vermietet"
+      },
+      {
+        id: 3,
+        type: "Fahrzeugfinanzierung",
+        object: "Geschäftsfahrzeug Oberklasse",
+        origNum: 64000,
+        restNum: 38400,
+        rate: "3,89 %",
+        monthly: "890,00 €",
+        until: "15.05.2028",
+        status: "Aktiv",
+        statusClass: "status-eigennutzung"
+      }
+    ];
+
+    function renderLoans() {
+      const tbody = document.getElementById("loansTableBody");
+      if (tbody) {
+        tbody.innerHTML = loansData.map(loan => `
+          <tr>
+            <td><strong>${loan.type}</strong><br><span style="font-size:0.78rem; color:var(--text-muted);">${loan.object}</span></td>
+            <td>${loan.origNum.toLocaleString("de-DE")} €</td>
+            <td><strong>${loan.restNum.toLocaleString("de-DE")} €</strong></td>
+            <td>${loan.rate}</td>
+            <td>${loan.monthly}</td>
+            <td>${loan.until}</td>
+            <td><span class="tag-status ${loan.statusClass}">${loan.status}</span></td>
+          </tr>
+        `).join("");
+      }
+
+      const adminLoanList = document.getElementById("adminLoanList");
+      if (adminLoanList) {
+        adminLoanList.innerHTML = loansData.map(loan => `
+          <div class="task-item">
+            <div>
+              <div class="task-name">${loan.type} · ${loan.object}</div>
+              <div class="task-sub">Restschuld: ${loan.restNum.toLocaleString("de-DE")} € · Zins: ${loan.rate} · Rate: ${loan.monthly}</div>
+            </div>
+            <button class="btn-danger-sm" onclick="adminDeleteLoan(${loan.id})">Löschen</button>
+          </div>
+        `).join("");
+      }
+    }
+
+    function adminAddLoan(event) {
+      event.preventDefault();
+      if (!isAdminAuthenticated) return;
+
+      const type = document.getElementById("admLoanType").value.trim();
+      const object = document.getElementById("admLoanObject").value.trim();
+      const origNum = parseFloat(document.getElementById("admLoanOrig").value) || 0;
+      const restNum = parseFloat(document.getElementById("admLoanRest").value) || 0;
+      const rate = document.getElementById("admLoanRate").value.trim();
+      const monthly = document.getElementById("admLoanMonthly").value.trim();
+      const until = document.getElementById("admLoanUntil").value.trim();
+
+      loansData.unshift({
+        id: Date.now(),
+        type,
+        object,
+        origNum,
+        restNum,
+        rate,
+        monthly,
+        until,
+        status: "Planmäßig",
+        statusClass: "status-vermietet"
+      });
+
+      event.target.reset();
+      renderLoans();
+      updateOverviewKPIs();
+      showToast("Neuer Finanzierungsvertrag wurde hinzugefügt.");
+    }
+
+    function adminDeleteLoan(id) {
+      if (!isAdminAuthenticated) return;
+      const idx = loansData.findIndex(l => l.id === id);
+      if (idx > -1) {
+        loansData.splice(idx, 1);
+        renderLoans();
+        updateOverviewKPIs();
+        showToast("Finanzierungsvertrag wurde entfernt.");
+      }
+    }
+
+    /* 5. VERWALTUNGSAUFGABEN */
+    const managementTasks = [
+      {
+        id: 1,
+        title: "Wirtschaftsplan 2027 für Eigentümerversammlung finalisieren",
+        meta: "WEG-Verwaltung · WEG Residenz am Park · Fällig: 20.12.2026",
+        status: "In Bearbeitung",
+        statusClass: "status-verkauf",
+        done: false
+      },
+      {
+        id: 2,
+        title: "Heizungswartung & Hydraulischer Abgleich koordinieren",
+        meta: "Instandhaltung · Mehrfamilienhaus Südvorstadt · Fachbetrieb beauftragt",
+        status: "Terminiert",
+        statusClass: "status-eigennutzung",
+        done: false
+      },
+      {
+        id: 3,
+        title: "Wohnungsübergabe & Mietvertragsunterzeichnung 2. OG",
+        meta: "Mietverwaltung · Rheinufer · Kaution & Übergabeprotokoll",
+        status: "Offen",
+        statusClass: "status-verkauf",
+        done: false
+      },
+      {
+        id: 4,
+        title: "Jahresabrechnung 2025 & Belegprüfung abgeschlossen",
+        meta: "Kaufmännische Verwaltung · Alle Einheiten abgerechnet",
+        status: "Erledigt",
+        statusClass: "status-vermietet",
+        done: true
+      }
+    ];
+
+    function renderTasks() {
+      const container = document.getElementById("taskListContainer");
+      const openCount = managementTasks.filter(t => !t.done).length;
+      const badge = document.getElementById("openTasksBadge");
+      if (badge) badge.textContent = openCount;
+
+      if (container) {
+        container.innerHTML = managementTasks.map(task => `
+          <div class="task-item ${task.done ? "completed" : ""}">
+            <div class="task-left">
+              <button class="task-checkbox ${isAdminAuthenticated ? "" : "readonly"}" onclick="toggleTask(${task.id})" aria-label="Status">
+                ${task.done ? "✓" : ""}
+              </button>
+              <div>
+                <div class="task-name">${task.title}</div>
+                <div class="task-sub">${task.meta}</div>
+              </div>
+            </div>
+            <span class="tag-status ${task.done ? "status-vermietet" : task.statusClass}">${task.done ? "Erledigt" : task.status}</span>
+          </div>
+        `).join("");
+      }
+
+      const adminTaskList = document.getElementById("adminTaskList");
+      if (adminTaskList) {
+        adminTaskList.innerHTML = managementTasks.map(task => `
+          <div class="task-item ${task.done ? "completed" : ""}">
+            <div class="task-left">
+              <button class="task-checkbox" onclick="toggleTask(${task.id})" aria-label="Status umschalten">
+                ${task.done ? "✓" : ""}
+              </button>
+              <div>
+                <div class="task-name">${task.title}</div>
+                <div class="task-sub">${task.meta}</div>
+              </div>
+            </div>
+            <button class="btn-danger-sm" onclick="adminDeleteTask(${task.id})">Löschen</button>
+          </div>
+        `).join("");
+      }
+    }
+
+    function toggleTask(id) {
+      if (!isAdminAuthenticated) {
+        showToast("Schreibgeschützt: Änderungen an Aufgaben sind nur im Admin-Bereich möglich.");
+        return;
+      }
+      const task = managementTasks.find(t => t.id === id);
+      if (task) {
+        task.done = !task.done;
+        renderTasks();
+        updateOverviewKPIs();
+        showToast(task.done ? "Vorgang als erledigt markiert." : "Vorgang wieder geöffnet.");
+      }
+    }
+
+    function adminDeleteTask(id) {
+      if (!isAdminAuthenticated) return;
+      const idx = managementTasks.findIndex(t => t.id === id);
+      if (idx > -1) {
+        managementTasks.splice(idx, 1);
+        renderTasks();
+        updateOverviewKPIs();
+        showToast("Aufgabe wurde gelöscht.");
+      }
+    }
+
+    /* 5B. DOKUMENTEN-CENTER */
+    const documentsData = [
+      {
+        id: 1,
+        title: "Wirtschaftsplan 2027 – WEG Residenz",
+        meta: "Erstellt am 04.12.2026 · Kaufmännische Verwaltung",
+        summary: "Gesamtvolumen Wirtschaftsplan: 48.600,00 € p.a. | Instandhaltungsrücklage: 12.400,00 € p.a. | Hausgeld-Vorauszahlung je Einheit: 337,50 € monatlich. Alle Positionen sind nach Miteigentumsanteilen (MEA) aufgeschlüsselt."
+      },
+      {
+        id: 2,
+        title: "Jahresabrechnung 2025 – Gesamt & Einzel",
+        meta: "Geprüft & freigegeben · Guthaben: +412,80 €",
+        summary: "Umlagefähige Betriebskosten: 3.120,40 € | Nicht umlagefähige Verwaltungskosten: 468,00 € | Geleistete Vorauszahlungen: 4.001,20 € | Abrechnungsguthaben zu Ihren Gunsten: +412,80 €."
+      },
+      {
+        id: 3,
+        title: "Beschlusssammlung & Protokoll ETV",
+        meta: "Eigentümerversammlung · 14 Tagesordnungspunkte",
+        summary: "TOP 1: Genehmigung der Jahresabrechnung (einstimmig angenommen) | TOP 2: Entlastung der Verwaltung | TOP 3: Energetische Dachsanierung & Fassadenpflege beauftragt."
+      },
+      {
+        id: 4,
+        title: "Mieterspiegel & Kautionsübersicht Q4",
+        meta: "Mietverwaltung · 100 % Zahlungseingang",
+        summary: "Alle Mietparteien haben ihre monatlichen Soll-Mieten pünktlich entrichtet. Mietkautionen sind insolvenzgeschützt auf separaten Treuhandkonten hinterlegt."
+      }
+    ];
+
+    function renderDocuments() {
+      const clientList = document.getElementById("clientDocList");
+      if (clientList) {
+        clientList.innerHTML = documentsData.map(doc => `
+          <div class="doc-item">
+            <div class="doc-info">
+              <div class="doc-icon">PDF</div>
+              <div>
+                <div style="font-size:0.89rem; font-weight:700; color:var(--text-espresso);">${doc.title}</div>
+                <div style="font-size:0.76rem; color:var(--text-muted);">${doc.meta}</div>
+              </div>
+            </div>
+            <button class="btn-outline" style="padding:7px 14px; font-size:0.78rem;" onclick="openDocumentPreviewById(${doc.id})">Vorschau</button>
+          </div>
+        `).join("");
+      }
+
+      const adminDocList = document.getElementById("adminDocList");
+      if (adminDocList) {
+        adminDocList.innerHTML = documentsData.map(doc => `
+          <div class="doc-item">
+            <div class="doc-info">
+              <div class="doc-icon">PDF</div>
+              <div>
+                <div style="font-size:0.86rem; font-weight:700; color:var(--text-espresso);">${doc.title}</div>
+                <div style="font-size:0.74rem; color:var(--text-muted);">${doc.meta}</div>
+              </div>
+            </div>
+            <button class="btn-danger-sm" onclick="adminDeleteDocument(${doc.id})">Entfernen</button>
+          </div>
+        `).join("");
+      }
+    }
+
+    function openDocumentPreviewById(id) {
+      const doc = documentsData.find(d => d.id === id);
+      if (doc) openDocumentPreview(doc.title, doc.summary);
+    }
+
+    function adminAddDocument(event) {
+      event.preventDefault();
+      if (!isAdminAuthenticated) return;
+      const title = document.getElementById("admDocTitle").value.trim();
+      const meta = document.getElementById("admDocMeta").value.trim();
+      const summary = document.getElementById("admDocSummary").value.trim();
+
+      documentsData.unshift({
+        id: Date.now(),
+        title,
+        meta,
+        summary
+      });
+
+      event.target.reset();
+      renderDocuments();
+      showToast("Dokument wurde im Kunden-Dokumentencenter veröffentlicht.");
+    }
+
+    function adminDeleteDocument(id) {
+      if (!isAdminAuthenticated) return;
+      const idx = documentsData.findIndex(d => d.id === id);
+      if (idx > -1) {
+        documentsData.splice(idx, 1);
+        renderDocuments();
+        showToast("Dokument wurde entfernt.");
+      }
+    }
+
+    /* 5C. KUNDENANFRAGEN */
+    const customerInquiries = [
+      {
+        id: 1,
+        sender: "Dr. Markus Weber",
+        contact: "m.weber@kanzlei-weber.de",
+        topic: "02 | Immobilienfinanzierung / Baufinanzierung",
+        message: "Bitte um Konditionsvergleich für eine Anschlussfinanzierung über 420.000 € ab Q2.",
+        status: "Neu"
+      },
+      {
+        id: 2,
+        sender: "Sabine & Thomas Klein",
+        contact: "+49 171 4829104",
+        topic: "01 | Immobilien (Kauf / Verkauf / Bewertung)",
+        message: "Wir interessieren uns für eine Besichtigung der Stadtvilla am Rheinufer.",
+        status: "In Bearbeitung"
+      }
+    ];
+
+    function renderAdminInquiries() {
+      const badge = document.getElementById("adminInquiryCount");
+      if (badge) badge.textContent = customerInquiries.length;
+
+      const list = document.getElementById("adminInquiriesList");
+      if (!list) return;
+
+      if (customerInquiries.length === 0) {
+        list.innerHTML = `<p style="font-size:0.88rem; color:var(--text-muted);">Aktuell liegen keine offenen Kundenanfragen vor.</p>`;
+        return;
+      }
+
+      list.innerHTML = customerInquiries.map(inq => {
+        const badgeCls = inq.status === "Erledigt" ? "status-vermietet" : (inq.status === "In Bearbeitung" ? "status-eigennutzung" : "status-verkauf");
+        return `
+          <div class="task-item" style="flex-wrap:wrap;">
+            <div style="max-width:650px;">
+              <div class="task-name">${inq.topic} · <span style="color:var(--gold-deep);">${inq.sender}</span></div>
+              <div class="task-sub"><strong>Kontakt:</strong> ${inq.contact}</div>
+              <div class="task-sub" style="margin-top:4px; color:var(--text-charcoal);">${inq.message}</div>
+            </div>
+            <div style="display:flex; align-items:center; gap:8px;">
+              <span class="tag-status ${badgeCls}">${inq.status}</span>
+              <button class="btn-outline" style="padding:6px 11px; font-size:0.75rem;" onclick="cycleInquiryStatus(${inq.id})">Status ändern</button>
+              <button class="btn-danger-sm" onclick="deleteInquiry(${inq.id})">Löschen</button>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function cycleInquiryStatus(id) {
+      if (!isAdminAuthenticated) return;
+      const inq = customerInquiries.find(i => i.id === id);
+      if (!inq) return;
+      const order = ["Neu", "In Bearbeitung", "Erledigt"];
+      const next = order[(order.indexOf(inq.status) + 1) % order.length];
+      inq.status = next;
+      renderAdminInquiries();
+      showToast(`Anfragestatus auf „${next}“ aktualisiert.`);
+    }
+
+    function deleteInquiry(id) {
+      if (!isAdminAuthenticated) return;
+      const idx = customerInquiries.findIndex(i => i.id === id);
+      if (idx > -1) {
+        customerInquiries.splice(idx, 1);
+        renderAdminInquiries();
+        showToast("Anfrage wurde gelöscht.");
+      }
+    }
+
+    /* 5D. ADMIN SUBTABS, STAMMDATEN & LIVE-KPIS */
+    function switchAdminTab(tabId, btn) {
+      document.querySelectorAll(".admin-panel-view").forEach(v => v.classList.remove("active"));
+      const target = document.getElementById(tabId);
+      if (target) target.classList.add("active");
+
+      document.querySelectorAll(".admin-subtab-btn").forEach(b => b.classList.remove("active"));
+      if (btn) btn.classList.add("active");
+    }
+
+    function adminSaveCompanySettings(event) {
+      event.preventDefault();
+      if (!isAdminAuthenticated) return;
+
+      const owner = document.getElementById("cfgOwner").value.trim();
+      const legalForm = document.getElementById("cfgLegalForm").value.trim();
+      const street = document.getElementById("cfgStreet").value.trim();
+      const city = document.getElementById("cfgCity").value.trim();
+      const phone = document.getElementById("cfgPhone").value.trim();
+      const email = document.getElementById("cfgEmail").value.trim();
+      const register = document.getElementById("cfgRegister").value.trim();
+      const vat = document.getElementById("cfgVat").value.trim();
+      const authority = document.getElementById("cfgAuthority").value.trim();
+
+      document.getElementById("infoAddressDisplay").textContent = `${street} · ${city}`;
+      document.getElementById("infoPhoneDisplay").textContent = `${phone} · Mo. – Fr. 08:30 – 18:00 Uhr`;
+      document.getElementById("infoEmailDisplay").textContent = `${email} · www.akcel-capital.de`;
+
+      document.getElementById("impCompanyBlock").innerHTML = `
+        <strong>AKCEL CAPITAL</strong><br />
+        Inhaber / Geschäftsführer: ${owner}<br />
+        Rechtsform: ${legalForm}<br />
+        Straße &amp; Hausnummer: ${street}<br />
+        PLZ &amp; Ort: ${city}
+      `;
+      document.getElementById("impContactBlock").innerHTML = `
+        Telefon: ${phone}<br />
+        E-Mail: ${email}<br />
+        Internet: www.akcel-capital.de<br />
+        Erreichbarkeit: Montag bis Freitag, 08:30 – 18:00 Uhr
+      `;
+      document.getElementById("impRegisterBlock").innerHTML = `
+        Registergericht &amp; Nummer: ${register}<br />
+        Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG:<br />
+        ${vat}
+      `;
+      document.getElementById("impLicenseBlock").innerHTML = `
+        Erlaubnis nach <strong>§ 34c Abs. 1 GewO</strong> (Immobilienmakler, Darlehensvermittler, Wohnimmobilienverwalter) sowie <strong>§ 34i Abs. 1 GewO</strong> (Immobiliardarlehensvermittler).<br />
+        Zuständige Aufsichtsbehörde / Erlaubnisbehörde:<br />
+        ${authority}
+      `;
+      document.getElementById("impResponsibleBlock").innerHTML = `
+        ${owner}<br />
+        Anschrift wie oben unter Anbieter &amp; Unternehmensangaben aufgeführt.
+      `;
+
+      showToast("Stammdaten & Impressum wurden erfolgreich aktualisiert.");
+    }
+
+    function updateOverviewKPIs() {
+      const totalVal = propertiesData.reduce((sum, p) => sum + (p.priceNum || 0), 0);
+      const totalRent = propertiesData.reduce((sum, p) => sum + (p.rentNum || 0), 0);
+      const totalDebt = loansData.reduce((sum, l) => sum + (l.restNum || 0), 0);
+      const openTasks = managementTasks.filter(t => !t.done).length;
+
+      const elVal = document.getElementById("kpiTotalPropertyValue");
+      const elPropSub = document.getElementById("kpiPropertyCountSub");
+      const elDebt = document.getElementById("kpiTotalDebtValue");
+      const elLoanSub = document.getElementById("kpiLoanCountSub");
+      const elRent = document.getElementById("kpiMonthlyRentValue");
+      const elTasks = document.getElementById("kpiOpenTasksValue");
+
+      if (elVal) elVal.textContent = totalVal.toLocaleString("de-DE") + " €";
+      if (elPropSub) elPropSub.textContent = `${propertiesData.length} Objekte im Portfolio`;
+      if (elDebt) elDebt.textContent = totalDebt.toLocaleString("de-DE") + " €";
+      if (elLoanSub) elLoanSub.textContent = `${loansData.length} aktive Finanzierungsverträge`;
+      if (elRent) elRent.textContent = totalRent.toLocaleString("de-DE") + " €";
+      if (elTasks) elTasks.textContent = `${openTasks} Vorgänge`;
+    }
+
+    /* 6. MODALS, KONTAKTFORMULAR & BENACHRICHTIGUNGEN */
+    function submitInlineContact(event) {
+      event.preventDefault();
+      const sender = document.getElementById("infoContactName").value.trim();
+      const contact = document.getElementById("infoContactEmail").value.trim();
+      const topic = document.getElementById("infoContactTopic").value;
+      const message = document.getElementById("infoContactMsg").value.trim();
+
+      customerInquiries.unshift({
+        id: Date.now(),
+        sender,
+        contact,
+        topic,
+        message,
+        status: "Neu"
+      });
+      renderAdminInquiries();
+
+      event.target.reset();
+      showToast("Vielen Dank! Ihre Nachricht an AKCEL CAPITAL wurde erfolgreich gesendet.");
+    }
+
+    function openTaskModal() {
+      if (!isAdminAuthenticated) {
+        showToast("Nur Administratoren können neue Verwaltungsvorgänge erfassen.");
+        return;
+      }
+      document.getElementById("uModalTitle").textContent = "Neuen Verwaltungsvorgang erfassen";
+      document.getElementById("uModalBody").innerHTML = `
+        <form onsubmit="submitNewTask(event)">
+          <div class="form-group">
+            <label class="form-label" for="newTaskTitle">Vorgang / Aufgabe *</label>
+            <input class="form-control" type="text" id="newTaskTitle" placeholder="z. B. Eigentümerversammlung einberufen" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="newTaskCategory">Bereich</label>
+            <select class="form-control" id="newTaskCategory">
+              <option value="WEG-Verwaltung">WEG-Verwaltung</option>
+              <option value="Mietverwaltung">Mietverwaltung</option>
+              <option value="Instandhaltung">Instandhaltung &amp; Technik</option>
+              <option value="Kaufmännische Verwaltung">Kaufmännische Verwaltung</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="newTaskNote">Objekt &amp; Frist *</label>
+            <input class="form-control" type="text" id="newTaskNote" placeholder="z. B. WEG Residenz am Park · Fällig: 15.01.2027" required />
+          </div>
+          <div style="display:flex; justify-content:flex-end; gap:10px; margin-top:16px;">
+            <button type="button" class="btn-outline" onclick="hideModal()">Abbrechen</button>
+            <button type="submit" class="btn-primary">Vorgang speichern</button>
+          </div>
+        </form>
+      `;
+      showModal();
+    }
+
+    function submitNewTask(event) {
+      event.preventDefault();
+      if (!isAdminAuthenticated) return;
+      const title = document.getElementById("newTaskTitle").value.trim();
+      const category = document.getElementById("newTaskCategory").value;
+      const note = document.getElementById("newTaskNote").value.trim();
+
+      managementTasks.unshift({
+        id: Date.now(),
+        title,
+        meta: `${category} · ${note}`,
+        status: "Offen",
+        statusClass: "status-verkauf",
+        done: false
+      });
+
+      renderTasks();
+      updateOverviewKPIs();
+      hideModal();
+      showToast("Neuer Verwaltungsvorgang wurde erfolgreich gespeichert.");
+    }
+
+    function openPropertyDetail(id) {
+      const prop = propertiesData.find(p => p.id === id);
+      if (!prop) return;
+      document.getElementById("uModalTitle").textContent = prop.title;
+      document.getElementById("uModalBody").innerHTML = `
+        <div style="margin-bottom:14px;">
+          <span class="tag-type">${prop.type}</span>
+          <span class="tag-status ${prop.statusClass}" style="margin-left:6px;">${prop.status}</span>
+        </div>
+        <p style="font-size:0.9rem; color:var(--text-charcoal); margin-bottom:16px; line-height:1.6;">${prop.details}</p>
+        <div style="background:var(--bg-ivory); border:1px solid var(--border-gold); border-radius:12px; padding:14px; display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:18px;">
+          <div>
+            <div style="font-size:0.74rem; color:var(--text-muted);">Standort &amp; Fläche</div>
+            <div style="font-size:0.86rem; font-weight:700;">${prop.location}</div>
+          </div>
+          <div>
+            <div style="font-size:0.74rem; color:var(--text-muted);">Objektwert</div>
+            <div style="font-size:0.86rem; font-weight:700;">${prop.price}</div>
+          </div>
+          <div>
+            <div style="font-size:0.74rem; color:var(--text-muted);">Monatlicher Ertrag</div>
+            <div style="font-size:0.86rem; font-weight:700;">${prop.rent}</div>
+          </div>
+          <div>
+            <div style="font-size:0.74rem; color:var(--text-muted);">Rendite / Bewertung</div>
+            <div style="font-size:0.86rem; font-weight:700; color:var(--gold-deep);">${prop.yield}</div>
+          </div>
+        </div>
+        <div style="display:flex; justify-content:flex-end; gap:10px;">
+          <button type="button" class="btn-outline" onclick="hideModal()">Schließen</button>
+          <button type="button" class="btn-primary" onclick="openRequestModal('Beratung zu: ${prop.title}')">Beratung anfragen</button>
+        </div>
+      `;
+      showModal();
+    }
+
+    function openDocumentPreview(title, summary) {
+      document.getElementById("uModalTitle").textContent = title;
+      document.getElementById("uModalBody").innerHTML = `
+        <div style="background:var(--bg-ivory); border:1px solid var(--border-gold); border-radius:12px; padding:16px; margin-bottom:18px; font-size:0.88rem; color:var(--text-charcoal); line-height:1.65;">
+          ${summary}
+        </div>
+        <div style="display:flex; justify-content:flex-end; gap:10px;">
+          <button type="button" class="btn-outline" onclick="hideModal()">Schließen</button>
+          <button type="button" class="btn-primary" onclick="hideModal(); showToast('Dokument wird für den Download vorbereitet...');">Als PDF anfordern</button>
+        </div>
+      `;
+      showModal();
+    }
+
+    function openRequestModal(defaultSubject) {
+      document.getElementById("uModalTitle").textContent = "Persönliche Anfrage an AKCEL CAPITAL";
+      document.getElementById("uModalBody").innerHTML = `
+        <form onsubmit="submitAdvisoryRequest(event)">
+          <div class="form-group">
+            <label class="form-label" for="reqSubject">Betreff / Anliegen *</label>
+            <input class="form-control" type="text" id="reqSubject" value="${defaultSubject || "Allgemeine Beratungsanfrage"}" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="reqContact">Ihre Telefonnummer oder E-Mail *</label>
+            <input class="form-control" type="text" id="reqContact" placeholder="z. B. max.mustermann@email.de oder 0170 ..." required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="reqNotes">Ergänzende Hinweise (optional)</label>
+            <textarea class="form-control" id="reqNotes" rows="3" placeholder="Wunschtermin für einen Rückruf oder weitere Details..."></textarea>
+          </div>
+          <div style="display:flex; justify-content:flex-end; gap:10px; margin-top:16px;">
+            <button type="button" class="btn-outline" onclick="hideModal()">Abbrechen</button>
+            <button type="submit" class="btn-primary">Anfrage absenden</button>
+          </div>
+        </form>
+      `;
+      showModal();
+    }
+
+    function submitAdvisoryRequest(event) {
+      event.preventDefault();
+      const topic = document.getElementById("reqSubject").value.trim();
+      const contact = document.getElementById("reqContact").value.trim();
+      const message = document.getElementById("reqNotes").value.trim() || "Rückruf / persönliche Beratung gewünscht.";
+
+      customerInquiries.unshift({
+        id: Date.now(),
+        sender: "Kundenportal-Nutzer",
+        contact,
+        topic,
+        message,
+        status: "Neu"
+      });
+      renderAdminInquiries();
+
+      hideModal();
+      showToast("Vielen Dank! Ihre Anfrage wurde an Ihr AKCEL CAPITAL Beraterteam übermittelt.");
+    }
+
+    function showModal() {
+      const backdrop = document.getElementById("universalModal");
+      if (backdrop) backdrop.classList.add("open");
+    }
+
+    function hideModal() {
+      const backdrop = document.getElementById("universalModal");
+      if (backdrop) backdrop.classList.remove("open");
+    }
+
+    let toastTimeout = null;
+    function showToast(message) {
+      const toast = document.getElementById("toastBox");
+      const msgEl = document.getElementById("toastMessage");
+      if (!toast || !msgEl) return;
+      msgEl.textContent = message;
+      toast.classList.add("show");
+      if (toastTimeout) clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.remove("show");
+      }, 3600);
+    }
+
+    /* 7. INTRO-SEQUENZ BEIM BETRETEN DER WEBSITE */
+    let introTimer = null;
+
+    function finishIntro() {
+      if (introTimer) clearTimeout(introTimer);
+      const overlay = document.getElementById("introOverlay");
+      const shell = document.getElementById("appShell");
+      if (overlay) overlay.classList.add("fade-out");
+      if (shell) shell.classList.add("revealed");
+    }
+
+    function startIntroSequence() {
+      if (introTimer) clearTimeout(introTimer);
+      const overlay = document.getElementById("introOverlay");
+      const shell = document.getElementById("appShell");
+
+      if (overlay && shell) {
+        overlay.classList.remove("fade-out");
+        shell.classList.remove("revealed");
+        introTimer = setTimeout(() => {
+          finishIntro();
+        }, 2100);
+      }
+    }
+
+    /* INITIALISIERUNG BEIM LADEN */
+    window.addEventListener("DOMContentLoaded", () => {
+      startIntroSequence();
+      renderSvgChart(chartDatasets.vermoegen);
+      recalculateFinance();
+      syncRoleUI();
+    });
   </script>
 </body>
 </html>
